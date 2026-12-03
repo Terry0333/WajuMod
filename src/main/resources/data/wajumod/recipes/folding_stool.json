@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "BBB",
+    "W W"
+  ],
+  "key": {
+    "B": {
+      "item": "minecraft:light_blue_concrete"
+    },
+    "W": {
+      "item": "minecraft:white_concrete"
+    }
+  },
+  "result": {
+    "item": "wajumod:folding_stool",
+    "count": 2
+  }
+}

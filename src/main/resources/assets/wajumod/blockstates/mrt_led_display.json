@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "wajumod:block/mrt_led_display"
+    },
+    "facing=east": {
+      "model": "wajumod:block/mrt_led_display",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "wajumod:block/mrt_led_display",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "wajumod:block/mrt_led_display",
+      "y": 270
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "wajumod:block/mrt_route_map"
+    },
+    "facing=east": {
+      "model": "wajumod:block/mrt_route_map",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "wajumod:block/mrt_route_map",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "wajumod:block/mrt_route_map",
+      "y": 270
+    }
+  }
+}

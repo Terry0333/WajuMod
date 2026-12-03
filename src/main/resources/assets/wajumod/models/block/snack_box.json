@@ -1,0 +1,160 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "front": "wajumod:block/snack_box_front",
+    "red": "wajumod:block/fire_red_metal",
+    "stick": "wajumod:block/pocky_stick",
+    "particle": "wajumod:block/snack_box_front"
+  },
+  "elements": [
+    {
+      "from": [
+        4,
+        0,
+        6
+      ],
+      "to": [
+        12,
+        6.5,
+        10
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#front"
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#front"
+        },
+        "east": {
+          "texture": "#red"
+        },
+        "west": {
+          "texture": "#red"
+        },
+        "up": {
+          "texture": "#red"
+        },
+        "down": {
+          "texture": "#red"
+        }
+      }
+    },
+    {
+      "from": [
+        5.5,
+        5.5,
+        7.5
+      ],
+      "to": [
+        6.3,
+        9.2,
+        8.3
+      ],
+      "rotation": {
+        "origin": [
+          6,
+          6,
+          8
+        ],
+        "axis": "z",
+        "angle": 22.5
+      },
+      "faces": {
+        "north": {
+          "texture": "#stick"
+        },
+        "south": {
+          "texture": "#stick"
+        },
+        "east": {
+          "texture": "#stick"
+        },
+        "west": {
+          "texture": "#stick"
+        },
+        "up": {
+          "texture": "#stick"
+        }
+      }
+    },
+    {
+      "from": [
+        7.6,
+        5.5,
+        7.6
+      ],
+      "to": [
+        8.4,
+        9.5,
+        8.4
+      ],
+      "faces": {
+        "north": {
+          "texture": "#stick"
+        },
+        "south": {
+          "texture": "#stick"
+        },
+        "east": {
+          "texture": "#stick"
+        },
+        "west": {
+          "texture": "#stick"
+        },
+        "up": {
+          "texture": "#stick"
+        }
+      }
+    },
+    {
+      "from": [
+        9.5,
+        5.5,
+        7.5
+      ],
+      "to": [
+        10.3,
+        9.0,
+        8.3
+      ],
+      "rotation": {
+        "origin": [
+          10,
+          6,
+          8
+        ],
+        "axis": "z",
+        "angle": -22.5
+      },
+      "faces": {
+        "north": {
+          "texture": "#stick"
+        },
+        "south": {
+          "texture": "#stick"
+        },
+        "east": {
+          "texture": "#stick"
+        },
+        "west": {
+          "texture": "#stick"
+        },
+        "up": {
+          "texture": "#stick"
+        }
+      }
+    }
+  ]
+}

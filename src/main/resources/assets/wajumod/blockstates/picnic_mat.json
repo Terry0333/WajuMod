@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "wajumod:block/picnic_mat"
+    },
+    "facing=east": {
+      "model": "wajumod:block/picnic_mat",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "wajumod:block/picnic_mat",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "wajumod:block/picnic_mat",
+      "y": 270
+    }
+  }
+}

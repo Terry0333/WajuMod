@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "wajumod:item/plushie/avemujica_uika_uniform"
+  }
+}

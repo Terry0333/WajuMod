@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "wajumod:block/mrt_hanging_strap"
+    },
+    "facing=east": {
+      "model": "wajumod:block/mrt_hanging_strap",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "wajumod:block/mrt_hanging_strap",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "wajumod:block/mrt_hanging_strap",
+      "y": 270
+    }
+  }
+}

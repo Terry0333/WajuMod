@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "BWB",
+    "WBW"
+  ],
+  "key": {
+    "B": {
+      "item": "minecraft:blue_carpet"
+    },
+    "W": {
+      "item": "minecraft:white_carpet"
+    }
+  },
+  "result": {
+    "item": "wajumod:blue_tarp_mat",
+    "count": 4
+  }
+}

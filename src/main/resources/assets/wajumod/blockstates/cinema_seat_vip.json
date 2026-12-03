@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "wajumod:block/cinema_seat_vip"
+    },
+    "facing=east": {
+      "model": "wajumod:block/cinema_seat_vip",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "wajumod:block/cinema_seat_vip",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "wajumod:block/cinema_seat_vip",
+      "y": 270
+    }
+  }
+}

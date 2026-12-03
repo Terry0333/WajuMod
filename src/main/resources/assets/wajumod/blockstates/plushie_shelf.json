@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "wajumod:block/plushie_shelf"
+    },
+    "facing=east": {
+      "model": "wajumod:block/plushie_shelf",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "wajumod:block/plushie_shelf",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "wajumod:block/plushie_shelf",
+      "y": 270
+    }
+  }
+}

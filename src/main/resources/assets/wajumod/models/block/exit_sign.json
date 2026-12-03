@@ -1,0 +1,49 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "front": "wajumod:block/exit_sign_front",
+    "body": "wajumod:block/mrt_wall_panel",
+    "particle": "wajumod:block/exit_sign_front"
+  },
+  "elements": [
+    {
+      "from": [
+        1,
+        5,
+        12.5
+      ],
+      "to": [
+        15,
+        13.5,
+        16
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            0,
+            16,
+            8
+          ],
+          "texture": "#front"
+        },
+        "south": {
+          "texture": "#body"
+        },
+        "east": {
+          "texture": "#body"
+        },
+        "west": {
+          "texture": "#body"
+        },
+        "up": {
+          "texture": "#body"
+        },
+        "down": {
+          "texture": "#body"
+        }
+      },
+      "shade": false
+    }
+  ]
+}

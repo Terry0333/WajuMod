@@ -1,0 +1,98 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "front": "wajumod:block/meetup_signboard_front",
+    "wood": "wajumod:block/wood_frame",
+    "particle": "wajumod:block/meetup_signboard_front"
+  },
+  "elements": [
+    {
+      "from": [
+        2.5,
+        0,
+        5.2
+      ],
+      "to": [
+        13.5,
+        13.2,
+        6.5
+      ],
+      "rotation": {
+        "origin": [
+          8,
+          13.2,
+          8
+        ],
+        "axis": "x",
+        "angle": -22.5
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#front"
+        },
+        "south": {
+          "texture": "#wood"
+        },
+        "east": {
+          "texture": "#wood"
+        },
+        "west": {
+          "texture": "#wood"
+        },
+        "up": {
+          "texture": "#wood"
+        },
+        "down": {
+          "texture": "#wood"
+        }
+      }
+    },
+    {
+      "from": [
+        2.5,
+        0,
+        9.5
+      ],
+      "to": [
+        13.5,
+        13.2,
+        10.8
+      ],
+      "rotation": {
+        "origin": [
+          8,
+          13.2,
+          8
+        ],
+        "axis": "x",
+        "angle": 22.5
+      },
+      "faces": {
+        "north": {
+          "texture": "#wood"
+        },
+        "south": {
+          "texture": "#wood"
+        },
+        "east": {
+          "texture": "#wood"
+        },
+        "west": {
+          "texture": "#wood"
+        },
+        "up": {
+          "texture": "#wood"
+        },
+        "down": {
+          "texture": "#wood"
+        }
+      }
+    }
+  ]
+}

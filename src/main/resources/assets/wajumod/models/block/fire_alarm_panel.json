@@ -1,0 +1,79 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "front": "wajumod:block/fire_alarm_front",
+    "red": "wajumod:block/fire_red_metal",
+    "beacon": "wajumod:block/fire_beacon",
+    "particle": "wajumod:block/fire_alarm_front"
+  },
+  "elements": [
+    {
+      "from": [
+        4.5,
+        3,
+        13
+      ],
+      "to": [
+        11.5,
+        13.5,
+        16
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#front"
+        },
+        "south": {
+          "texture": "#red"
+        },
+        "east": {
+          "texture": "#red"
+        },
+        "west": {
+          "texture": "#red"
+        },
+        "up": {
+          "texture": "#red"
+        },
+        "down": {
+          "texture": "#red"
+        }
+      }
+    },
+    {
+      "from": [
+        6.8,
+        13.5,
+        13.6
+      ],
+      "to": [
+        9.2,
+        14.8,
+        15.6
+      ],
+      "shade": false,
+      "faces": {
+        "north": {
+          "texture": "#beacon"
+        },
+        "south": {
+          "texture": "#beacon"
+        },
+        "east": {
+          "texture": "#beacon"
+        },
+        "west": {
+          "texture": "#beacon"
+        },
+        "up": {
+          "texture": "#beacon"
+        }
+      }
+    }
+  ]
+}

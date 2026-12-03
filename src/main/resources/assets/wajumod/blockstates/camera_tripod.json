@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "wajumod:block/camera_tripod"
+    },
+    "facing=east": {
+      "model": "wajumod:block/camera_tripod",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "wajumod:block/camera_tripod",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "wajumod:block/camera_tripod",
+      "y": 270
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "wajumod:block/mrt_door_glass"
+    },
+    "facing=east": {
+      "model": "wajumod:block/mrt_door_glass",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "wajumod:block/mrt_door_glass",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "wajumod:block/mrt_door_glass",
+      "y": 270
+    }
+  }
+}

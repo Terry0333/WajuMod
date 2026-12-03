@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "RWR",
+    "WRW"
+  ],
+  "key": {
+    "R": {
+      "item": "minecraft:red_carpet"
+    },
+    "W": {
+      "item": "minecraft:white_carpet"
+    }
+  },
+  "result": {
+    "item": "wajumod:picnic_mat",
+    "count": 4
+  }
+}

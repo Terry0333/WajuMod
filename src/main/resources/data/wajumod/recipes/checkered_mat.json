@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "PWP",
+    "WPW"
+  ],
+  "key": {
+    "P": {
+      "item": "minecraft:pink_carpet"
+    },
+    "W": {
+      "item": "minecraft:white_carpet"
+    }
+  },
+  "result": {
+    "item": "wajumod:checkered_mat",
+    "count": 4
+  }
+}

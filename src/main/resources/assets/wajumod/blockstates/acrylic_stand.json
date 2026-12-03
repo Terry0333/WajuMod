@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "wajumod:block/acrylic_stand"
+    },
+    "facing=east": {
+      "model": "wajumod:block/acrylic_stand",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "wajumod:block/acrylic_stand",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "wajumod:block/acrylic_stand",
+      "y": 270
+    }
+  }
+}

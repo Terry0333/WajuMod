@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "wajumod:item/plushie/mygo_taki_uniform"
+  }
+}

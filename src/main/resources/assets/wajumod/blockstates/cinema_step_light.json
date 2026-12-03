@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "wajumod:block/cinema_step_light"
+    },
+    "facing=east": {
+      "model": "wajumod:block/cinema_step_light",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "wajumod:block/cinema_step_light",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "wajumod:block/cinema_step_light",
+      "y": 270
+    }
+  }
+}

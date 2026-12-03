@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "wajumod:block/starry_mat"
+    },
+    "facing=east": {
+      "model": "wajumod:block/starry_mat",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "wajumod:block/starry_mat",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "wajumod:block/starry_mat",
+      "y": 270
+    }
+  }
+}

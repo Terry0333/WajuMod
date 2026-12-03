@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "wajumod:block/meetup_signboard"
+    },
+    "facing=east": {
+      "model": "wajumod:block/meetup_signboard",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "wajumod:block/meetup_signboard",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "wajumod:block/meetup_signboard",
+      "y": 270
+    }
+  }
+}

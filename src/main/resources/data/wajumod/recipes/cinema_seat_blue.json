@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "U  ",
+    "UUU",
+    "B B"
+  ],
+  "key": {
+    "U": {
+      "item": "minecraft:blue_wool"
+    },
+    "B": {
+      "item": "minecraft:black_concrete"
+    }
+  },
+  "result": {
+    "item": "wajumod:cinema_seat_blue",
+    "count": 2
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "wajumod:block/fire_hydrant_box"
+    },
+    "facing=east": {
+      "model": "wajumod:block/fire_hydrant_box",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "wajumod:block/fire_hydrant_box",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "wajumod:block/fire_hydrant_box",
+      "y": 270
+    }
+  }
+}

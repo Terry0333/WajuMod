@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "wajumod:block/mrt_window"
+    },
+    "facing=east": {
+      "model": "wajumod:block/mrt_window",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "wajumod:block/mrt_window",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "wajumod:block/mrt_window",
+      "y": 270
+    }
+  }
+}

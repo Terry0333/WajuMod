@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "wajumod:block/escape_descender"
+    },
+    "facing=east": {
+      "model": "wajumod:block/escape_descender",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "wajumod:block/escape_descender",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "wajumod:block/escape_descender",
+      "y": 270
+    }
+  }
+}

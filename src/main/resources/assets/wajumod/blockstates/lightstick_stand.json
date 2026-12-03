@@ -1,0 +1,154 @@
+{
+  "variants": {
+    "color=0,facing=north": {
+      "model": "wajumod:block/lightstick_stand_0"
+    },
+    "color=0,facing=east": {
+      "model": "wajumod:block/lightstick_stand_0",
+      "y": 90
+    },
+    "color=0,facing=south": {
+      "model": "wajumod:block/lightstick_stand_0",
+      "y": 180
+    },
+    "color=0,facing=west": {
+      "model": "wajumod:block/lightstick_stand_0",
+      "y": 270
+    },
+    "color=1,facing=north": {
+      "model": "wajumod:block/lightstick_stand_1"
+    },
+    "color=1,facing=east": {
+      "model": "wajumod:block/lightstick_stand_1",
+      "y": 90
+    },
+    "color=1,facing=south": {
+      "model": "wajumod:block/lightstick_stand_1",
+      "y": 180
+    },
+    "color=1,facing=west": {
+      "model": "wajumod:block/lightstick_stand_1",
+      "y": 270
+    },
+    "color=2,facing=north": {
+      "model": "wajumod:block/lightstick_stand_2"
+    },
+    "color=2,facing=east": {
+      "model": "wajumod:block/lightstick_stand_2",
+      "y": 90
+    },
+    "color=2,facing=south": {
+      "model": "wajumod:block/lightstick_stand_2",
+      "y": 180
+    },
+    "color=2,facing=west": {
+      "model": "wajumod:block/lightstick_stand_2",
+      "y": 270
+    },
+    "color=3,facing=north": {
+      "model": "wajumod:block/lightstick_stand_3"
+    },
+    "color=3,facing=east": {
+      "model": "wajumod:block/lightstick_stand_3",
+      "y": 90
+    },
+    "color=3,facing=south": {
+      "model": "wajumod:block/lightstick_stand_3",
+      "y": 180
+    },
+    "color=3,facing=west": {
+      "model": "wajumod:block/lightstick_stand_3",
+      "y": 270
+    },
+    "color=4,facing=north": {
+      "model": "wajumod:block/lightstick_stand_4"
+    },
+    "color=4,facing=east": {
+      "model": "wajumod:block/lightstick_stand_4",
+      "y": 90
+    },
+    "color=4,facing=south": {
+      "model": "wajumod:block/lightstick_stand_4",
+      "y": 180
+    },
+    "color=4,facing=west": {
+      "model": "wajumod:block/lightstick_stand_4",
+      "y": 270
+    },
+    "color=5,facing=north": {
+      "model": "wajumod:block/lightstick_stand_5"
+    },
+    "color=5,facing=east": {
+      "model": "wajumod:block/lightstick_stand_5",
+      "y": 90
+    },
+    "color=5,facing=south": {
+      "model": "wajumod:block/lightstick_stand_5",
+      "y": 180
+    },
+    "color=5,facing=west": {
+      "model": "wajumod:block/lightstick_stand_5",
+      "y": 270
+    },
+    "color=6,facing=north": {
+      "model": "wajumod:block/lightstick_stand_6"
+    },
+    "color=6,facing=east": {
+      "model": "wajumod:block/lightstick_stand_6",
+      "y": 90
+    },
+    "color=6,facing=south": {
+      "model": "wajumod:block/lightstick_stand_6",
+      "y": 180
+    },
+    "color=6,facing=west": {
+      "model": "wajumod:block/lightstick_stand_6",
+      "y": 270
+    },
+    "color=7,facing=north": {
+      "model": "wajumod:block/lightstick_stand_7"
+    },
+    "color=7,facing=east": {
+      "model": "wajumod:block/lightstick_stand_7",
+      "y": 90
+    },
+    "color=7,facing=south": {
+      "model": "wajumod:block/lightstick_stand_7",
+      "y": 180
+    },
+    "color=7,facing=west": {
+      "model": "wajumod:block/lightstick_stand_7",
+      "y": 270
+    },
+    "color=8,facing=north": {
+      "model": "wajumod:block/lightstick_stand_8"
+    },
+    "color=8,facing=east": {
+      "model": "wajumod:block/lightstick_stand_8",
+      "y": 90
+    },
+    "color=8,facing=south": {
+      "model": "wajumod:block/lightstick_stand_8",
+      "y": 180
+    },
+    "color=8,facing=west": {
+      "model": "wajumod:block/lightstick_stand_8",
+      "y": 270
+    },
+    "color=9,facing=north": {
+      "model": "wajumod:block/lightstick_stand_9"
+    },
+    "color=9,facing=east": {
+      "model": "wajumod:block/lightstick_stand_9",
+      "y": 90
+    },
+    "color=9,facing=south": {
+      "model": "wajumod:block/lightstick_stand_9",
+      "y": 180
+    },
+    "color=9,facing=west": {
+      "model": "wajumod:block/lightstick_stand_9",
+      "y": 270
+    }
+  }
+}

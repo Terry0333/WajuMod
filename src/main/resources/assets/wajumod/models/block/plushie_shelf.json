@@ -1,0 +1,106 @@
+{
+  "parent": "minecraft:block/block",
+  "render_type": "minecraft:translucent",
+  "textures": {
+    "acrylic": "wajumod:block/acrylic_clear",
+    "particle": "wajumod:block/acrylic_clear"
+  },
+  "elements": [
+    {
+      "from": [
+        0,
+        0,
+        0
+      ],
+      "to": [
+        16,
+        4,
+        6
+      ],
+      "faces": {
+        "north": {
+          "texture": "#acrylic"
+        },
+        "south": {
+          "texture": "#acrylic"
+        },
+        "east": {
+          "texture": "#acrylic"
+        },
+        "west": {
+          "texture": "#acrylic"
+        },
+        "up": {
+          "texture": "#acrylic"
+        },
+        "down": {
+          "texture": "#acrylic"
+        }
+      }
+    },
+    {
+      "from": [
+        0,
+        0,
+        6
+      ],
+      "to": [
+        16,
+        9,
+        11
+      ],
+      "faces": {
+        "north": {
+          "texture": "#acrylic"
+        },
+        "south": {
+          "texture": "#acrylic"
+        },
+        "east": {
+          "texture": "#acrylic"
+        },
+        "west": {
+          "texture": "#acrylic"
+        },
+        "up": {
+          "texture": "#acrylic"
+        },
+        "down": {
+          "texture": "#acrylic"
+        }
+      }
+    },
+    {
+      "from": [
+        0,
+        0,
+        11
+      ],
+      "to": [
+        16,
+        14,
+        16
+      ],
+      "faces": {
+        "north": {
+          "texture": "#acrylic"
+        },
+        "south": {
+          "texture": "#acrylic"
+        },
+        "east": {
+          "texture": "#acrylic"
+        },
+        "west": {
+          "texture": "#acrylic"
+        },
+        "up": {
+          "texture": "#acrylic"
+        },
+        "down": {
+          "texture": "#acrylic"
+        }
+      }
+    }
+  ]
+}

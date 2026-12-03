@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "wajumod:block/exit_sign"
+    },
+    "facing=east": {
+      "model": "wajumod:block/exit_sign",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "wajumod:block/exit_sign",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "wajumod:block/exit_sign",
+      "y": 270
+    }
+  }
+}

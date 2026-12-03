@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "WWW",
+    "WCW",
+    "W W"
+  ],
+  "key": {
+    "W": {
+      "item": "minecraft:oak_planks"
+    },
+    "C": {
+      "item": "minecraft:green_concrete"
+    }
+  },
+  "result": {
+    "item": "wajumod:meetup_signboard",
+    "count": 1
+  }
+}

@@ -1,0 +1,164 @@
+{
+  "music.kao": {
+    "sounds": [
+      {
+        "name": "wajumod:music/kao",
+        "stream": true,
+        "attenuation_distance": 36
+      }
+    ]
+  },
+  "music.black_shout": {
+    "sounds": [
+      {
+        "name": "wajumod:music/black_shout",
+        "stream": true,
+        "attenuation_distance": 36
+      }
+    ]
+  },
+  "music.daylight": {
+    "sounds": [
+      {
+        "name": "wajumod:music/daylight",
+        "stream": true,
+        "attenuation_distance": 36
+      }
+    ]
+  },
+  "music.fire_bird": {
+    "sounds": [
+      {
+        "name": "wajumod:music/fire_bird",
+        "stream": true,
+        "attenuation_distance": 36
+      }
+    ]
+  },
+  "music.hell_or_hell": {
+    "sounds": [
+      {
+        "name": "wajumod:music/hell_or_hell",
+        "stream": true,
+        "attenuation_distance": 36
+      }
+    ]
+  },
+  "music.hey_day": {
+    "sounds": [
+      {
+        "name": "wajumod:music/hey_day",
+        "stream": true,
+        "attenuation_distance": 36
+      }
+    ]
+  },
+  "music.killkiss": {
+    "sounds": [
+      {
+        "name": "wajumod:music/killkiss",
+        "stream": true,
+        "attenuation_distance": 36
+      }
+    ]
+  },
+  "music.yolo": {
+    "sounds": [
+      {
+        "name": "wajumod:music/yolo",
+        "stream": true,
+        "attenuation_distance": 36
+      }
+    ]
+  },
+  "music.mugen_mousou": {
+    "sounds": [
+      {
+        "name": "wajumod:music/mugen_mousou",
+        "stream": true,
+        "attenuation_distance": 36
+      }
+    ]
+  },
+  "music.silhouette_dance": {
+    "sounds": [
+      {
+        "name": "wajumod:music/silhouette_dance",
+        "stream": true,
+        "attenuation_distance": 36
+      }
+    ]
+  },
+  "music.egao_no_orchestra": {
+    "sounds": [
+      {
+        "name": "wajumod:music/egao_no_orchestra",
+        "stream": true,
+        "attenuation_distance": 36
+      }
+    ]
+  },
+  "music.shuwarin_dreamin": {
+    "sounds": [
+      {
+        "name": "wajumod:music/shuwarin_dreamin",
+        "stream": true,
+        "attenuation_distance": 36
+      }
+    ]
+  },
+  "music.kizuna_music": {
+    "sounds": [
+      {
+        "name": "wajumod:music/kizuna_music",
+        "stream": true,
+        "attenuation_distance": 36
+      }
+    ]
+  },
+  "music.phantom_thief": {
+    "sounds": [
+      {
+        "name": "wajumod:music/phantom_thief",
+        "stream": true,
+        "attenuation_distance": 36
+      }
+    ]
+  },
+  "music.teardrops": {
+    "sounds": [
+      {
+        "name": "wajumod:music/teardrops",
+        "stream": true,
+        "attenuation_distance": 36
+      }
+    ]
+  },
+  "music.tenka_toitsu": {
+    "sounds": [
+      {
+        "name": "wajumod:music/tenka_toitsu",
+        "stream": true,
+        "attenuation_distance": 36
+      }
+    ]
+  },
+  "music.shakunetsu_bonfire": {
+    "sounds": [
+      {
+        "name": "wajumod:music/shakunetsu_bonfire",
+        "stream": true,
+        "attenuation_distance": 36
+      }
+    ]
+  },
+  "music.pengyou_de_jiu_dj": {
+    "sounds": [
+      {
+        "name": "wajumod:music/pengyou_de_jiu_dj",
+        "stream": true,
+        "attenuation_distance": 36
+      }
+    ]
+  }
+}
