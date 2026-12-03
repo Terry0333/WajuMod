@@ -1,5 +1,6 @@
 package com.wajumod.client;
 
+import com.wajumod.block.entity.SpeakerBlockEntity;
 import com.wajumod.music.MusicCatalog;
 import com.wajumod.network.ModNetwork;
 import com.wajumod.network.SpeakerActionC2SPacket;
@@ -10,7 +11,7 @@ import net.minecraft.core.BlockPos;
 import net.minecraft.network.chat.Component;
 
 public class SpeakerScreen extends Screen {
-    private static final int PANEL_W = 280;
+    private static final int PANEL_W = 286;
     private static final int PANEL_H = 228;
     private static final int VISIBLE_ROWS = 7;
     private static final int ROW_H = 20;
@@ -18,17 +19,17 @@ public class SpeakerScreen extends Screen {
     private final BlockPos speakerPos;
     private int trackIndex;
     private boolean playing;
-    private boolean loopSingle;
+    private int playMode;
     private int scrollOffset = 0;
 
-    private Button loopButton;
+    private Button modeButton;
 
-    public SpeakerScreen(BlockPos speakerPos, int trackIndex, boolean playing, boolean loopSingle) {
+    public SpeakerScreen(BlockPos speakerPos, int trackIndex, boolean playing, int playMode) {
         super(Component.literal("娃聚藍牙音響"));
         this.speakerPos = speakerPos;
         this.trackIndex = Math.max(0, Math.min(MusicCatalog.size() - 1, trackIndex));
         this.playing = playing;
-        this.loopSingle = loopSingle;
+        this.playMode = Math.floorMod(playMode, 3);
         this.scrollOffset = Math.max(0, Math.min(maxScroll(), this.trackIndex - 2));
     }
 
@@ -40,13 +41,21 @@ public class SpeakerScreen extends Screen {
         return trackIndex;
     }
 
-    public void syncState(int trackIndex, boolean playing, boolean loopSingle) {
+    public void syncState(int trackIndex, boolean playing, int playMode) {
         this.trackIndex = Math.max(0, Math.min(MusicCatalog.size() - 1, trackIndex));
         this.playing = playing;
-        this.loopSingle = loopSingle;
-        if (loopButton != null) {
-            loopButton.setMessage(Component.literal(loopSingle ? "🔁 單曲循環" : "▶ 單次播放"));
+        this.playMode = Math.floorMod(playMode, 3);
+        if (modeButton != null) {
+            modeButton.setMessage(Component.literal(modeButtonLabel(this.playMode)));
         }
+    }
+
+    private static String modeButtonLabel(int mode) {
+        return switch (mode) {
+            case SpeakerBlockEntity.MODE_AUTO_NEXT -> "🔁 列表連播";
+            case SpeakerBlockEntity.MODE_LOOP_SINGLE -> "🔂 單曲循環";
+            default -> "▶ 單次播放";
+        };
     }
 
     private int maxScroll() {
@@ -79,10 +88,10 @@ public class SpeakerScreen extends Screen {
                 ModNetwork.sendToServer(new SpeakerActionC2SPacket(speakerPos, SpeakerActionC2SPacket.ACTION_NEXT, 0)))
                 .bounds(px + 134, btnY, 62, 20).build());
 
-        loopButton = addRenderableWidget(Button.builder(
-                Component.literal(loopSingle ? "🔁 單曲循環" : "▶ 單次播放"), b ->
-                ModNetwork.sendToServer(new SpeakerActionC2SPacket(speakerPos, SpeakerActionC2SPacket.ACTION_TOGGLE_LOOP, 0)))
-                .bounds(px + 200, btnY, 70, 20).build());
+        modeButton = addRenderableWidget(Button.builder(
+                Component.literal(modeButtonLabel(playMode)), b ->
+                ModNetwork.sendToServer(new SpeakerActionC2SPacket(speakerPos, SpeakerActionC2SPacket.ACTION_TOGGLE_MODE, 0)))
+                .bounds(px + 200, btnY, 76, 20).build());
     }
 
     @Override
@@ -113,7 +122,6 @@ public class SpeakerScreen extends Screen {
                     return true;
                 }
             }
-            // Scrollbar click
             int sbX = px + PANEL_W - 14;
             if (mouseX >= sbX - 2 && mouseX <= sbX + 8 && mouseY >= listY && mouseY < listY + VISIBLE_ROWS * ROW_H) {
                 double frac = (mouseY - listY) / (double) (VISIBLE_ROWS * ROW_H);
@@ -131,11 +139,9 @@ public class SpeakerScreen extends Screen {
         int px = panelX();
         int py = panelY();
 
-        // Main modern dark audio panel
         g.fill(px - 2, py - 2, px + PANEL_W + 2, py + PANEL_H + 2, 0xFF33DDFF);
         g.fill(px, py, px + PANEL_W, py + PANEL_H, 0xF0181A22);
 
-        // Header bar
         g.fill(px, py, px + PANEL_W, py + 42, 0xFF222634);
         g.drawCenteredString(this.font, "♪ 娃聚藍牙音響 — 歌單點播（共 " + MusicCatalog.size() + " 首）", px + PANEL_W / 2, py + 8, 0xFF66EEFF);
 
@@ -144,7 +150,6 @@ public class SpeakerScreen extends Screen {
                 : "⏹ 目前待機（點擊下方歌名即可播放）";
         g.drawCenteredString(this.font, status, px + PANEL_W / 2, py + 24, playing ? 0xFFFF88CC : 0xFFAAAAAA);
 
-        // Song list
         int listX = px + 10;
         int listY = py + 48;
         int listW = PANEL_W - 28;
@@ -168,7 +173,6 @@ public class SpeakerScreen extends Screen {
             g.drawString(this.font, prefix + track.title(), listX + 6, ry + 6, textColor, false);
         }
 
-        // Scrollbar
         int sbX = px + PANEL_W - 14;
         g.fill(sbX, listY, sbX + 6, listY + listH, 0xFF262B3A);
         if (maxScroll() > 0) {

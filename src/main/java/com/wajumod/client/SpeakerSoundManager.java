@@ -1,5 +1,6 @@
 package com.wajumod.client;
 
+import com.wajumod.block.entity.SpeakerBlockEntity;
 import com.wajumod.registry.ModSounds;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.sounds.SoundManager;
@@ -23,19 +24,33 @@ public final class SpeakerSoundManager {
 
     public record DanceTransform(float scaleX, float scaleY, float hopY) {}
 
-    public static void handlePlay(BlockPos pos, int trackIndex, boolean loopSingle) {
+    public static void handlePlay(BlockPos pos, int trackIndex, int playMode) {
         Minecraft mc = Minecraft.getInstance();
         SoundManager manager = mc.getSoundManager();
         BlockPos key = pos.immutable();
+        boolean loopSingle = (playMode == SpeakerBlockEntity.MODE_LOOP_SINGLE);
 
-        SpeakerSoundInstance existing = ACTIVE.remove(key);
-        if (existing != null) {
-            existing.forceStop();
-            manager.stop(existing);
+        SpeakerSoundInstance existing = ACTIVE.get(key);
+        if (trackIndex < 0) {
+            if (existing != null) {
+                ACTIVE.remove(key);
+                existing.forceStop();
+                manager.stop(existing);
+            }
+            return;
         }
 
-        if (trackIndex < 0) {
+        // If the exact same track is already playing and only the playMode changed, update loop flag seamlessly!
+        if (existing != null && !existing.isFinished() && existing.getTrackIndex() == trackIndex
+                && (existing.getPlaybackSeconds() <= 1.5 || manager.isActive(existing))) {
+            existing.setLoopSingle(loopSingle);
             return;
+        }
+
+        if (existing != null) {
+            ACTIVE.remove(key);
+            existing.forceStop();
+            manager.stop(existing);
         }
 
         SoundEvent sound = ModSounds.getTrackSound(trackIndex);
@@ -107,29 +122,24 @@ public final class SpeakerSoundManager {
         float hopY = 0.0f;
 
         if (p < 0.15) {
-            // 0.00 -> 0.15: Snappy drop into extreme pancake squish (just like 朋友的酒.mp4!)
             double u = p / 0.15;
             double ease = 1.0 - Math.pow(1.0 - u, 2.0);
-            scaleY = (float) (0.76 - 0.30 * ease); // drops to 0.46!
+            scaleY = (float) (0.76 - 0.30 * ease);
         } else if (p < 0.46) {
-            // 0.15 -> 0.46: Explosive Q彈 jelly spring rebound up to tall stretch!
             double u = (p - 0.15) / 0.31;
             double ease = Math.sin(u * Math.PI * 0.5);
-            scaleY = (float) (0.46 + 0.80 * ease); // pops up to 1.26!
+            scaleY = (float) (0.46 + 0.80 * ease);
             hopY = (float) (Math.sin(u * Math.PI) * 0.045);
         } else if (p < 0.78) {
-            // 0.46 -> 0.78: Elastic pudding secondary wobble (extra Q彈 bounce feel!)
             double u = (p - 0.46) / 0.32;
             double settle = Math.cos(u * Math.PI * 1.5);
             scaleY = (float) (1.02 + 0.24 * Math.exp(-2.2 * u) * settle);
         } else {
-            // 0.78 -> 1.00: Anticipation compression heading smoothly into the next beat hit
             double u = (p - 0.78) / 0.22;
             double ease = u * u;
-            scaleY = (float) (1.02 - 0.26 * ease); // down to 0.76 ready for impact!
+            scaleY = (float) (1.02 - 0.26 * ease);
         }
 
-        // Volume-conserving horizontal stretch: super wide when squished flat, slim when tall!
         float scaleX = (float) Math.pow(1.0 / Math.max(0.35, scaleY), 0.48);
 
         return new DanceTransform(scaleX, scaleY, hopY);

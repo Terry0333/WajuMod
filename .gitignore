@@ -4,6 +4,7 @@ run/
 *.iml
 .idea/
 Screenshot_*.jpg
+*.mp4
 音樂/
 *.jar
 !gradle/wrapper/gradle-wrapper.jar

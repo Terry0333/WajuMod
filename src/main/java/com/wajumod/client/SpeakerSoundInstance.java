@@ -15,6 +15,7 @@ public class SpeakerSoundInstance extends AbstractTickableSoundInstance {
     private final int trackIndex;
     private double elapsedSeconds = 0.0;
     private long lastNanos;
+    private int ticksAlive = 0;
     private boolean finished = false;
 
     public SpeakerSoundInstance(SoundEvent sound, BlockPos pos, int trackIndex, boolean loopSingle) {
@@ -41,6 +42,10 @@ public class SpeakerSoundInstance extends AbstractTickableSoundInstance {
         return trackIndex;
     }
 
+    public void setLoopSingle(boolean loopSingle) {
+        this.looping = loopSingle;
+    }
+
     public boolean isFinished() {
         return finished || this.isStopped();
     }
@@ -62,6 +67,7 @@ public class SpeakerSoundInstance extends AbstractTickableSoundInstance {
 
     @Override
     public void tick() {
+        ticksAlive++;
         Minecraft mc = Minecraft.getInstance();
         Level level = mc.level;
         if (level == null || !level.isLoaded(pos)) {
@@ -70,7 +76,14 @@ public class SpeakerSoundInstance extends AbstractTickableSoundInstance {
             return;
         }
         BlockState state = level.getBlockState(pos);
-        if (!(state.getBlock() instanceof SpeakerBlock) || !state.getValue(SpeakerBlock.POWERED)) {
+        if (!(state.getBlock() instanceof SpeakerBlock)) {
+            this.finished = true;
+            this.stop();
+            return;
+        }
+        // Grace period (25 ticks = 1.25s) so our S2C play packet arriving ahead of the vanilla
+        // POWERED=true blockstate sync NEVER kills the newly started track!
+        if (ticksAlive > 25 && !state.getValue(SpeakerBlock.POWERED)) {
             this.finished = true;
             this.stop();
         }

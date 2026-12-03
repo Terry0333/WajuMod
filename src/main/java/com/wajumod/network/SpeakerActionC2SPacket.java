@@ -19,7 +19,7 @@ public record SpeakerActionC2SPacket(BlockPos pos, int action, int trackIndex) {
     public static final int ACTION_STOP = 1;
     public static final int ACTION_PREV = 2;
     public static final int ACTION_NEXT = 3;
-    public static final int ACTION_TOGGLE_LOOP = 4;
+    public static final int ACTION_TOGGLE_MODE = 4;
 
     public static void encode(SpeakerActionC2SPacket msg, FriendlyByteBuf buf) {
         buf.writeBlockPos(msg.pos);
@@ -48,7 +48,7 @@ public record SpeakerActionC2SPacket(BlockPos pos, int action, int trackIndex) {
                     int idx = Math.floorMod(msg.trackIndex, total);
                     be.setPlayingState(idx, true);
                     level.setBlock(msg.pos, state.setValue(SpeakerBlock.POWERED, true), 3);
-                    ModNetwork.sendToTracking(level, msg.pos, new SpeakerPlayS2CPacket(msg.pos, idx, be.isLoopSingle()));
+                    ModNetwork.sendToTracking(level, msg.pos, new SpeakerPlayS2CPacket(msg.pos, idx, be.getPlayMode()));
                     player.displayClientMessage(
                             Component.literal("♪ 正在播放：" + MusicCatalog.get(idx).title())
                                     .withStyle(ChatFormatting.AQUA), true);
@@ -56,7 +56,7 @@ public record SpeakerActionC2SPacket(BlockPos pos, int action, int trackIndex) {
                 case ACTION_STOP -> {
                     be.setPlayingState(be.getTrackIndex(), false);
                     level.setBlock(msg.pos, state.setValue(SpeakerBlock.POWERED, false), 3);
-                    ModNetwork.sendToTracking(level, msg.pos, new SpeakerPlayS2CPacket(msg.pos, -1, be.isLoopSingle()));
+                    ModNetwork.sendToTracking(level, msg.pos, new SpeakerPlayS2CPacket(msg.pos, -1, be.getPlayMode()));
                     player.displayClientMessage(
                             Component.literal("⏹ 已停止播放").withStyle(ChatFormatting.GRAY), true);
                 }
@@ -64,7 +64,7 @@ public record SpeakerActionC2SPacket(BlockPos pos, int action, int trackIndex) {
                     int idx = Math.floorMod(be.getTrackIndex() - 1, total);
                     be.setPlayingState(idx, true);
                     level.setBlock(msg.pos, state.setValue(SpeakerBlock.POWERED, true), 3);
-                    ModNetwork.sendToTracking(level, msg.pos, new SpeakerPlayS2CPacket(msg.pos, idx, be.isLoopSingle()));
+                    ModNetwork.sendToTracking(level, msg.pos, new SpeakerPlayS2CPacket(msg.pos, idx, be.getPlayMode()));
                     player.displayClientMessage(
                             Component.literal("⏮ 正在播放：" + MusicCatalog.get(idx).title())
                                     .withStyle(ChatFormatting.AQUA), true);
@@ -73,20 +73,28 @@ public record SpeakerActionC2SPacket(BlockPos pos, int action, int trackIndex) {
                     int idx = Math.floorMod(be.getTrackIndex() + 1, total);
                     be.setPlayingState(idx, true);
                     level.setBlock(msg.pos, state.setValue(SpeakerBlock.POWERED, true), 3);
-                    ModNetwork.sendToTracking(level, msg.pos, new SpeakerPlayS2CPacket(msg.pos, idx, be.isLoopSingle()));
+                    ModNetwork.sendToTracking(level, msg.pos, new SpeakerPlayS2CPacket(msg.pos, idx, be.getPlayMode()));
                     player.displayClientMessage(
                             Component.literal("⏭ 正在播放：" + MusicCatalog.get(idx).title())
                                     .withStyle(ChatFormatting.AQUA), true);
                 }
-                case ACTION_TOGGLE_LOOP -> {
-                    be.setLoopSingle(!be.isLoopSingle());
+                case ACTION_TOGGLE_MODE -> {
+                    int nextMode = (be.getPlayMode() + 1) % 3;
+                    be.setPlayMode(nextMode);
+                    int syncTrack = be.isPlaying() ? be.getTrackIndex() : -1;
+                    // Only notify UI/loop mode without restarting the currently playing track unnecessarily!
                     if (be.isPlaying()) {
-                        ModNetwork.sendToTracking(level, msg.pos,
-                                new SpeakerPlayS2CPacket(msg.pos, be.getTrackIndex(), be.isLoopSingle()));
+                        ModNetwork.sendToTracking(level, msg.pos, new SpeakerPlayS2CPacket(msg.pos, syncTrack, nextMode));
+                    } else {
+                        ModNetwork.sendToTracking(level, msg.pos, new SpeakerPlayS2CPacket(msg.pos, -1, nextMode));
                     }
+                    String modeLabel = switch (nextMode) {
+                        case SpeakerBlockEntity.MODE_AUTO_NEXT -> "🔁 列表連播（自動播下一首）";
+                        case SpeakerBlockEntity.MODE_LOOP_SINGLE -> "🔂 單曲循環";
+                        default -> "▶ 單次播放";
+                    };
                     player.displayClientMessage(
-                            Component.literal(be.isLoopSingle() ? "🔁 已切換為：單曲循環" : "▶ 已切換為：單次播放")
-                                    .withStyle(ChatFormatting.YELLOW), true);
+                            Component.literal("播放模式：" + modeLabel).withStyle(ChatFormatting.YELLOW), true);
                 }
             }
         });

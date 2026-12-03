@@ -89,12 +89,26 @@ tasks.register('copyJarToRoot') {
     dependsOn 'reobfJar'
     doLast {
         def jarFile = tasks.named('jar').get().archiveFile.get().asFile
-        def targetFile = project.file(jarFile.name)
-        java.nio.file.Files.copy(
-                jarFile.toPath(),
-                targetFile.toPath(),
-                java.nio.file.StandardCopyOption.REPLACE_EXISTING
-        )
+        def deployDirs = [
+                project.projectDir,
+                new File('C:/Users/terry/curseforge/minecraft/Instances/777/mods')
+        ]
+        for (File dir : deployDirs) {
+            if (dir.isDirectory()) {
+                dir.listFiles()?.each { File f ->
+                    if (f.isFile() && f.name.startsWith("${mod_id}-") && f.name.endsWith('.jar')) {
+                        f.delete()
+                    }
+                }
+                def targetFile = new File(dir, jarFile.name)
+                java.nio.file.Files.copy(
+                        jarFile.toPath(),
+                        targetFile.toPath(),
+                        java.nio.file.StandardCopyOption.REPLACE_EXISTING
+                )
+                logger.lifecycle("Copied ${jarFile.name} -> ${targetFile.absolutePath}")
+            }
+        }
     }
 }
 

@@ -31,14 +31,13 @@ public class PeacockLightBlock extends HorizontalDecorBlock implements EntityBlo
     public static final BooleanProperty LIT = BlockStateProperties.LIT;
     private static final VoxelShape SHAPE = Block.box(1.0, 0.0, 5.0, 15.0, 15.0, 11.0);
 
-    private static final Vector3f[] NEON_COLORS = {
-            new Vector3f(1.0f, 1.0f, 1.0f),
-            new Vector3f(1.0f, 0.1f, 0.65f),
-            new Vector3f(0.1f, 0.95f, 1.0f),
-            new Vector3f(1.0f, 0.95f, 0.1f),
-            new Vector3f(0.2f, 1.0f, 0.3f),
-            new Vector3f(1.0f, 0.35f, 0.05f),
-            new Vector3f(0.75f, 0.2f, 1.0f)
+    // Pure Ultra-Orange (UO / 究極橘) solar flare palette!
+    private static final Vector3f[] UO_ORANGE_COLORS = {
+            new Vector3f(1.0f, 0.42f, 0.0f),   // Ultra Orange
+            new Vector3f(1.0f, 0.62f, 0.05f),  // Blazing Amber
+            new Vector3f(1.0f, 0.85f, 0.20f),  // Solar Gold
+            new Vector3f(1.0f, 0.97f, 0.78f),  // Overexposed White-Gold
+            new Vector3f(1.0f, 0.30f, 0.0f)    // Deep Burning Orange
     };
 
     public PeacockLightBlock(Properties properties) {
@@ -66,9 +65,9 @@ public class PeacockLightBlock extends HorizontalDecorBlock implements EntityBlo
             level.playSound(null, pos, SoundEvents.BEACON_ACTIVATE, SoundSource.BLOCKS,
                     0.7f, nextLit ? 1.8f : 0.6f);
             player.displayClientMessage(Component.literal(nextLit
-                    ? "⚡⚡ 厄介孔雀燈：高頻超亮爆閃啟動！（光害注意！） ⚡⚡"
+                    ? "⚡⚡ 厄介孔雀燈：UO 橘光全功率高頻爆閃啟動！（光害警告！） ⚡⚡"
                     : "厄介孔雀燈已關閉（眼睛暫時得救）")
-                    .withStyle(nextLit ? ChatFormatting.YELLOW : ChatFormatting.GRAY), true);
+                    .withStyle(nextLit ? ChatFormatting.GOLD : ChatFormatting.GRAY), true);
         }
         return InteractionResult.sidedSuccess(level.isClientSide);
     }
@@ -78,43 +77,43 @@ public class PeacockLightBlock extends HorizontalDecorBlock implements EntityBlo
         if (!state.getValue(LIT)) return;
 
         double cx = pos.getX() + 0.5;
-        double cy = pos.getY() + 0.65;
+        double cy = pos.getY() + 0.62;
         double cz = pos.getZ() + 0.5;
 
-        // Frequent blinding camera-flash particles!
+        // Intense blinding flash bursts!
         if (random.nextInt(2) == 0) {
             level.addParticle(ParticleTypes.FLASH,
-                    cx + (random.nextDouble() - 0.5) * 0.4,
-                    cy + (random.nextDouble() - 0.5) * 0.3,
-                    cz + (random.nextDouble() - 0.5) * 0.4,
+                    cx + (random.nextDouble() - 0.5) * 0.35,
+                    cy + (random.nextDouble() - 0.5) * 0.25,
+                    cz + (random.nextDouble() - 0.5) * 0.35,
                     0, 0, 0);
         }
 
-        // High-frequency neon sparks & glare bursts
-        for (int i = 0; i < 3; i++) {
-            Vector3f col = NEON_COLORS[random.nextInt(NEON_COLORS.length)];
-            level.addParticle(new DustParticleOptions(col, 1.8f),
-                    cx + (random.nextDouble() - 0.5) * 0.9,
-                    cy + (random.nextDouble() - 0.35) * 0.75,
-                    cz + (random.nextDouble() - 0.5) * 0.9,
-                    0, 0.04, 0);
+        // Blazing Ultra-Orange glare dust halo
+        for (int i = 0; i < 4; i++) {
+            Vector3f col = UO_ORANGE_COLORS[random.nextInt(UO_ORANGE_COLORS.length)];
+            level.addParticle(new DustParticleOptions(col, 2.2f),
+                    cx + (random.nextDouble() - 0.5) * 1.15,
+                    cy + (random.nextDouble() - 0.35) * 0.85,
+                    cz + (random.nextDouble() - 0.5) * 1.15,
+                    0, 0.03, 0);
         }
 
-        level.addParticle(ParticleTypes.END_ROD,
-                cx + (random.nextDouble() - 0.5) * 0.6,
-                cy + (random.nextDouble() - 0.3) * 0.5,
-                cz + (random.nextDouble() - 0.5) * 0.6,
-                (random.nextDouble() - 0.5) * 0.08,
-                random.nextDouble() * 0.08,
-                (random.nextDouble() - 0.5) * 0.08);
+        level.addParticle(ParticleTypes.FLAME,
+                cx + (random.nextDouble() - 0.5) * 0.55,
+                cy + (random.nextDouble() - 0.3) * 0.45,
+                cz + (random.nextDouble() - 0.5) * 0.55,
+                (random.nextDouble() - 0.5) * 0.05,
+                random.nextDouble() * 0.05,
+                (random.nextDouble() - 0.5) * 0.05);
 
-        level.addParticle(ParticleTypes.ELECTRIC_SPARK,
+        level.addParticle(ParticleTypes.END_ROD,
                 cx + (random.nextDouble() - 0.5) * 0.7,
-                cy + (random.nextDouble() - 0.3) * 0.6,
+                cy + (random.nextDouble() - 0.3) * 0.55,
                 cz + (random.nextDouble() - 0.5) * 0.7,
-                (random.nextDouble() - 0.5) * 0.15,
-                random.nextDouble() * 0.12,
-                (random.nextDouble() - 0.5) * 0.15);
+                (random.nextDouble() - 0.5) * 0.09,
+                random.nextDouble() * 0.08,
+                (random.nextDouble() - 0.5) * 0.09);
     }
 
     @Nullable

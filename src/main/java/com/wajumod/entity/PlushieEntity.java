@@ -73,7 +73,7 @@ public class PlushieEntity extends Entity {
     }
 
     public void setPlushieScale(float scale) {
-        float clamped = Math.max(0.4f, Math.min(3.0f, scale));
+        float clamped = Math.max(0.3f, Math.min(10.0f, scale));
         this.entityData.set(DATA_SCALE, clamped);
         this.refreshDimensions();
     }
@@ -97,7 +97,18 @@ public class PlushieEntity extends Entity {
     @Override
     public EntityDimensions getDimensions(Pose pose) {
         float s = getPlushieScale();
-        return EntityDimensions.scalable(0.44f * s, 0.58f * s);
+        return EntityDimensions.scalable(Math.min(1.8f, 0.44f * s), Math.min(2.4f, 0.58f * s));
+    }
+
+    @Override
+    public net.minecraft.world.phys.AABB getBoundingBoxForCulling() {
+        float s = getPlushieScale();
+        double half = 0.45 * s;
+        double h = 0.85 * s;
+        return new net.minecraft.world.phys.AABB(
+                getX() - half, getY() - 0.1, getZ() - half,
+                getX() + half, getY() + h, getZ() + half
+        );
     }
 
     @Override
