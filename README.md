@@ -3,9 +3,9 @@
 **Minecraft Java Edition 1.20.1 Forge** 模組 —— 在 Minecraft 裡辦一場道地的台灣 BanG Dream! 娃聚！
 
 ## 下載安裝
-1. 前往本專案右側的 **[Releases](https://github.com/Terry0333/WajuMod/releases)** 下載最新版本的 `wajumod-1.4.1.jar`。
+1. 前往本專案右側的 **[Releases](https://github.com/Terry0333/WajuMod/releases)** 下載最新版本的 `wajumod-1.4.2.jar`。
 2. 確認已安裝 **Minecraft 1.20.1 + Forge 47.x**。
-3. 將 `wajumod-1.4.1.jar` 放進 `.minecraft/mods` 資料夾即可遊玩。
+3. 將 `wajumod-1.4.2.jar` 放進 `.minecraft/mods` 資料夾即可遊玩。
 
 ---
 
