@@ -2,9 +2,12 @@ package com.wajumod.entity;
 
 import com.wajumod.item.PlushieAdjusterItem;
 import com.wajumod.plushie.PlushieCatalog;
+import com.wajumod.plushie.ShoulderPlushieData;
 import com.wajumod.registry.ModItems;
+import net.minecraft.ChatFormatting;
 import net.minecraft.core.particles.ParticleTypes;
 import net.minecraft.nbt.CompoundTag;
+import net.minecraft.network.chat.Component;
 import net.minecraft.network.protocol.Packet;
 import net.minecraft.network.protocol.game.ClientGamePacketListener;
 import net.minecraft.network.syncher.EntityDataAccessor;
@@ -163,6 +166,32 @@ public class PlushieEntity extends Entity {
         }
 
         if (player.isShiftKeyDown()) {
+            if (held.isEmpty()) {
+                if (!this.level().isClientSide) {
+                    ShoulderPlushieData.MountResult res = ShoulderPlushieData.tryMount(player, getPlushieId());
+                    PlushieCatalog.PlushieInfo info = PlushieCatalog.getOrDefault(getPlushieId());
+                    if (res == ShoulderPlushieData.MountResult.MOUNTED_LEFT
+                            || res == ShoulderPlushieData.MountResult.MOUNTED_RIGHT) {
+                        String side = (res == ShoulderPlushieData.MountResult.MOUNTED_LEFT) ? "左肩" : "右肩";
+                        this.playSound(SoundEvents.WOOL_PLACE, 0.85f, 1.35f);
+                        if (this.level() instanceof ServerLevel serverLevel) {
+                            serverLevel.sendParticles(ParticleTypes.HEART,
+                                    this.getX(), this.getY() + 0.35 * getPlushieScale(), this.getZ(),
+                                    3, 0.14, 0.10, 0.14, 0.02);
+                        }
+                        player.displayClientMessage(
+                                Component.literal("✨ 已將「" + info.band() + " " + info.nameZh() + "」抱上" + side + "！（按 G 鍵或空手 Shift+右鍵地面可放下）")
+                                        .withStyle(ChatFormatting.LIGHT_PURPLE), true);
+                        this.discard();
+                    } else {
+                        this.playSound(SoundEvents.WOOL_STEP, 0.7f, 0.75f);
+                        player.displayClientMessage(
+                                Component.literal("肩膀已經坐滿了！（按 G 鍵或空手 Shift+右鍵地面可取下，左鍵可直接收回背包）")
+                                        .withStyle(ChatFormatting.YELLOW), true);
+                    }
+                }
+                return InteractionResult.sidedSuccess(this.level().isClientSide);
+            }
             if (!this.level().isClientSide) {
                 pickupByPlayer(player);
             }

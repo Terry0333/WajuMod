@@ -145,5 +145,31 @@ public final class SpeakerSoundManager {
         return new DanceTransform(scaleX, scaleY, hopY);
     }
 
+    /**
+     * Returns true if ANY of the 18 WajuMod Live Speaker tracks is currently playing near (x, y, z).
+     * Used so shoulder plushies can sway gently along to every Live song!
+     */
+    public static boolean isAnySpeakerPlayingNear(double x, double y, double z) {
+        if (ACTIVE.isEmpty()) return false;
+        SoundManager manager = Minecraft.getInstance().getSoundManager();
+        Iterator<Map.Entry<BlockPos, SpeakerSoundInstance>> it = ACTIVE.entrySet().iterator();
+        while (it.hasNext()) {
+            Map.Entry<BlockPos, SpeakerSoundInstance> entry = it.next();
+            SpeakerSoundInstance inst = entry.getValue();
+            if (inst.isFinished() || (inst.getPlaybackSeconds() > 1.5 && !manager.isActive(inst))) {
+                it.remove();
+                continue;
+            }
+            BlockPos bp = entry.getKey();
+            double dx = (bp.getX() + 0.5) - x;
+            double dy = (bp.getY() + 0.5) - y;
+            double dz = (bp.getZ() + 0.5) - z;
+            if (dx * dx + dy * dy + dz * dz <= DANCE_RANGE_SQ) {
+                return true;
+            }
+        }
+        return false;
+    }
+
     private SpeakerSoundManager() {}
 }

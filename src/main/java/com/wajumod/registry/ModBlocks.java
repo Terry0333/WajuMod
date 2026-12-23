@@ -6,6 +6,7 @@ import com.wajumod.block.FloorMatBlock;
 import com.wajumod.block.HorizontalDecorBlock;
 import com.wajumod.block.LightstickBlock;
 import com.wajumod.block.MrtPoleBlock;
+import com.wajumod.block.PeacockAuraLightBlock;
 import com.wajumod.block.PeacockLightBlock;
 import com.wajumod.block.PlushieCarrierBlock;
 import com.wajumod.block.SpeakerBlock;
@@ -157,7 +158,19 @@ public final class ModBlocks {
     // === F. 應援與創意娃聚小物件 (Lightsticks, Peacock Strobe, Carrier Bag & Props) ===
     public static final RegistryObject<Block> PEACOCK_LIGHT = registerScenery("peacock_light",
             () -> new PeacockLightBlock(propProps(MapColor.SNOW, SoundType.AMETHYST)
-                    .lightLevel(state -> state.getValue(PeacockLightBlock.LIT) ? 15 : 0)));
+                    .lightLevel(state -> !state.getValue(PeacockLightBlock.LIT) ? 0
+                            : (state.getValue(PeacockLightBlock.PULSE) ? 15 : 3))));
+
+    // Internal invisible wide-area dynamic strobe light relay (auto-expires back to air, no item/tab)
+    public static final RegistryObject<Block> PEACOCK_AURA_LIGHT = BLOCKS.register("peacock_aura_light",
+            () -> new PeacockAuraLightBlock(BlockBehaviour.Properties.of()
+                    .mapColor(MapColor.NONE)
+                    .replaceable()
+                    .noCollission()
+                    .noOcclusion()
+                    .air()
+                    .noLootTable()
+                    .lightLevel(state -> state.getValue(PeacockAuraLightBlock.LEVEL))));
     public static final RegistryObject<Block> LIGHTSTICK_STAND = registerScenery("lightstick_stand",
             () -> new LightstickBlock(propProps(MapColor.COLOR_LIGHT_BLUE, SoundType.AMETHYST)
                     .lightLevel(s -> 10)));

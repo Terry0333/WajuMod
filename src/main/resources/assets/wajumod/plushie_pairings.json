@@ -1,0 +1,1415 @@
+{
+  "_comment": "娃聚模組 CP／組合貼貼彩蛋對照表（可自由增刪修改，存檔後在遊戲中按 F3+T 即可即時重載！）",
+  "presetVersion": 5,
+  "removedBuiltins": [
+    "sakiko_yukina",
+    "sakiko_rinko",
+    "uika_kasumi",
+    "mutsumi_sayo",
+    "umiri_layer",
+    "arale_kasumi",
+    "arale_kokoro",
+    "cross_gen_vocals",
+    "anon_aya",
+    "soyo_lisa"
+  ],
+  "pairRadius": 1.5,
+  "bubbleMinIntervalSeconds": 10,
+  "bubbleMaxIntervalSeconds": 20,
+  "bubbleDurationSeconds": 3.2,
+  "pairings": [
+    {
+      "id": "kasumi_arisa",
+      "title": "香澄 × 有咲",
+      "members": ["kasumi", "arisa"],
+      "color": "#FF5599",
+      "quotes": [
+        "香澄：「有咲～今天的星之鼓動也超閃耀！」",
+        "有咲：「吵死了笨蛋香澄……下次練習別遲到啦。」",
+        "「一起去地下室練團吧♪」"
+      ]
+    },
+    {
+      "id": "kasumi_tae",
+      "title": "香澄 × 多惠",
+      "members": ["kasumi", "tae"],
+      "color": "#5599FF",
+      "quotes": [
+        "多惠：「香澄，練完團要不要一起去看兔子？」",
+        "香澄：「好耶！閃閃發亮又心跳不已♪」"
+      ]
+    },
+    {
+      "id": "rimi_saaya",
+      "title": "里美 × 沙綾",
+      "members": ["rimi", "saaya"],
+      "color": "#FF99BB",
+      "quotes": [
+        "里美：「山吹麵包店的巧克力螺世界第一好吃！」",
+        "沙綾：「剛出爐的喔，里美趁熱吃吧♪」"
+      ]
+    },
+    {
+      "id": "kasumi_saaya",
+      "title": "香澄 × 沙綾",
+      "members": ["kasumi", "saaya"],
+      "color": "#FFAA55",
+      "quotes": [
+        "沙綾：「香澄的笑容總是很有感染力呢。」",
+        "香澄：「能和沙綾一起組樂團真是太好了！」"
+      ]
+    },
+    {
+      "id": "tae_rimi",
+      "title": "多惠 × 里美",
+      "members": ["tae", "rimi"],
+      "color": "#88AADD",
+      "quotes": [
+        "多惠：「里美，要不要摸摸看我家的兔子？」",
+        "里美：「好、好可愛喔，毛茸茸的讓人好放鬆♪」"
+      ]
+    },
+    {
+      "id": "tae_arisa",
+      "title": "多惠 × 有咲",
+      "members": ["tae", "arisa"],
+      "color": "#99BBEE",
+      "quotes": [
+        "多惠：「有咲家的盆栽今天看起來也很有精神呢。」",
+        "有咲：「妳別突然跟盆栽打招呼啦……不過謝囉。」"
+      ]
+    },
+    {
+      "id": "saaya_arisa",
+      "title": "沙綾 × 有咲",
+      "members": ["saaya", "arisa"],
+      "color": "#FFCC77",
+      "quotes": [
+        "沙綾：「有咲每次嘴上嫌麻煩，其實都很用心準備呢。」",
+        "有咲：「才、才沒有！我只是不想看到練習進度落後而已！」"
+      ]
+    },
+    {
+      "id": "rimi_arisa",
+      "title": "里美 × 有咲",
+      "members": ["rimi", "arisa"],
+      "color": "#EE88CC",
+      "quotes": [
+        "里美：「有咲醬教的和弦我終於彈順了！」",
+        "有咲：「哼、做得不錯嘛，里美本來就很努力呀。」"
+      ]
+    },
+    {
+      "id": "ran_moca",
+      "title": "蘭 × 摩卡",
+      "members": ["ran", "moca"],
+      "color": "#EE4455",
+      "quotes": [
+        "摩卡：「小蘭今天也很努力喔～去買麵包吧♪」",
+        "蘭：「摩卡，別又盯著麵包店櫥窗發呆了。」",
+        "「一如既往，我們五個人在一起。」"
+      ]
+    },
+    {
+      "id": "himari_tomoe",
+      "title": "緋瑪麗 × 巴",
+      "members": ["himari", "tomoe"],
+      "color": "#FF7788",
+      "quotes": [
+        "緋瑪麗：「欸嘿嘿～巴果然是最可靠的大姊姊！」",
+        "巴：「好啦好啦，大家一起嘿嘿喔！」"
+      ]
+    },
+    {
+      "id": "ran_tsugumi",
+      "title": "蘭 × 鶇",
+      "members": ["ran", "tsugumi"],
+      "color": "#FFBB77",
+      "quotes": [
+        "鶇：「小蘭，我泡了熱咖啡，休息一下吧！」",
+        "蘭：「謝謝妳，小鶇總是這麼細心。」"
+      ]
+    },
+    {
+      "id": "moca_tsugumi",
+      "title": "摩卡 × 鶇",
+      "members": ["moca", "tsugumi"],
+      "color": "#77CCAA",
+      "quotes": [
+        "摩卡：「小鶇做的甜點和麵包最棒了～」",
+        "鶇：「摩卡醬喜歡的話，我明天再多做一點喔♪」"
+      ]
+    },
+    {
+      "id": "ran_himari",
+      "title": "蘭 × 緋瑪麗",
+      "members": ["ran", "himari"],
+      "color": "#FF6677",
+      "quotes": [
+        "緋瑪麗：「小蘭！我們的嘿嘿喔口號今天也要喊出來喔！」",
+        "蘭：「真拿妳沒辦法……就這一次喔。」"
+      ]
+    },
+    {
+      "id": "ran_tomoe",
+      "title": "蘭 × 巴",
+      "members": ["ran", "tomoe"],
+      "color": "#DD3344",
+      "quotes": [
+        "巴：「小蘭，今天的歌聲特別有氣勢喔！」",
+        "蘭：「因為背後有巴的鼓聲撐著呀。」"
+      ]
+    },
+    {
+      "id": "moca_himari",
+      "title": "摩卡 × 緋瑪麗",
+      "members": ["moca", "himari"],
+      "color": "#FFAABB",
+      "quotes": [
+        "摩卡：「小緋的減肥計畫，從明天再開始對吧～」",
+        "緋瑪麗：「摩卡！不准講出來啦～！」"
+      ]
+    },
+    {
+      "id": "tomoe_tsugumi",
+      "title": "巴 × 鶇",
+      "members": ["tomoe", "tsugumi"],
+      "color": "#EE8855",
+      "quotes": [
+        "巴：「小鶇，忙完店裡記得也要好好休息喔！」",
+        "鶇：「嗯！謝謝巴醬一直這麼關心我♪」"
+      ]
+    },
+    {
+      "id": "aya_chisato",
+      "title": "彩 × 千聖",
+      "members": ["aya", "chisato"],
+      "color": "#FF88BB",
+      "quotes": [
+        "彩：「千聖醬！今天的舞台我一定會全力以赴！」",
+        "千聖：「嗯，彩醬已經是很棒的主唱了呢。」",
+        "「大家一起、萬紫千紅♪」"
+      ]
+    },
+    {
+      "id": "aya_hina",
+      "title": "彩 × 日菜",
+      "members": ["aya", "hina"],
+      "color": "#55EEBB",
+      "quotes": [
+        "日菜：「彩醬～今天的練習也超嚕♪」",
+        "彩：「日菜醬！別突然跑那麼快呀～」"
+      ]
+    },
+    {
+      "id": "maya_eve",
+      "title": "麻彌 × 伊芙",
+      "members": ["maya", "eve"],
+      "color": "#99DDCC",
+      "quotes": [
+        "伊芙：「武士道！麻彌小姐對器材的熱情太帥氣了！」",
+        "麻彌：「呼呵呵，伊芙醬總是這麼有精神呢。」"
+      ]
+    },
+    {
+      "id": "aya_maya",
+      "title": "彩 × 麻彌",
+      "members": ["aya", "maya"],
+      "color": "#88DDAA",
+      "quotes": [
+        "彩：「麻彌醬幫我調的麥克風音色唱起來超順！」",
+        "麻彌：「呼呵呵，彩醬喜歡真是太好了♪」"
+      ]
+    },
+    {
+      "id": "aya_eve",
+      "title": "彩 × 伊芙",
+      "members": ["aya", "eve"],
+      "color": "#FFBBCC",
+      "quotes": [
+        "伊芙：「彩小姐的偶像之魂充滿武士道精神！」",
+        "彩：「謝謝伊芙醬！我們一起向大家傳遞笑容吧♪」"
+      ]
+    },
+    {
+      "id": "hina_chisato",
+      "title": "日菜 × 千聖",
+      "members": ["hina", "chisato"],
+      "color": "#99EECC",
+      "quotes": [
+        "日菜：「千聖醬的表情演技真的好嚕喔～」",
+        "千聖：「呵呵，日菜醬的直覺總是能給大家帶來驚喜呢。」"
+      ]
+    },
+    {
+      "id": "hina_maya",
+      "title": "日菜 × 麻彌",
+      "members": ["hina", "maya"],
+      "color": "#66DDAA",
+      "quotes": [
+        "日菜：「麻彌醬，這顆效果器按下去會發出什麼聲音？」",
+        "麻彌：「呼呵呵，這個說來話長喔，我慢慢示範給妳聽！」"
+      ]
+    },
+    {
+      "id": "chisato_eve",
+      "title": "千聖 × 伊芙",
+      "members": ["chisato", "eve"],
+      "color": "#FFEEAA",
+      "quotes": [
+        "千聖：「伊芙醬今天也把和服穿得很端莊呢。」",
+        "伊芙：「謝謝千聖小姐！這是對日本文化的敬意！」"
+      ]
+    },
+    {
+      "id": "yukina_lisa",
+      "title": "友希那 × 莉莎",
+      "members": ["yukina", "lisa"],
+      "color": "#8866FF",
+      "quotes": [
+        "莉莎：「友希那，我烤了餅乾喔，稍微休息一下吧♪」",
+        "友希那：「……謝謝妳，莉莎。妳總是在身邊支持我。」",
+        "「妳做好將一切獻給 Roselia 的覺悟了嗎？」"
+      ]
+    },
+    {
+      "id": "sayo_hina",
+      "title": "紗夜 × 日菜（冰川雙子）",
+      "members": ["sayo", "hina"],
+      "color": "#44DDCC",
+      "quotes": [
+        "日菜：「姊姊～能和姊姊一起彈吉他，真是太嚕了♪」",
+        "紗夜：「……日菜，今天也一起吃薯條吧。」",
+        "「雙子星的旋律，終於重疊在一起了。」"
+      ]
+    },
+    {
+      "id": "ako_rinko",
+      "title": "亞子 × 燐子",
+      "members": ["ako", "rinko"],
+      "color": "#AA66FF",
+      "quotes": [
+        "亞子：「燐燐！今天的演奏超帥氣的！」",
+        "燐子：「亞子醬……謝謝妳，有妳在我就不會害怕了。」",
+        "「暗黑魔導士與聖潔騎士，今天也並肩作戰！」"
+      ]
+    },
+    {
+      "id": "sayo_rinko",
+      "title": "紗夜 × 燐子",
+      "members": ["sayo", "rinko"],
+      "color": "#7788EE",
+      "quotes": [
+        "燐子：「紗夜桑，這段樂譜的節奏我想再對一次……」",
+        "紗夜：「好的，白金同學。我們一起把細節做到完美。」"
+      ]
+    },
+    {
+      "id": "yukina_sayo",
+      "title": "友希那 × 紗夜",
+      "members": ["yukina", "sayo"],
+      "color": "#6677DD",
+      "quotes": [
+        "紗夜：「湊同學，剛剛副歌的合奏節拍還想再磨練一次。」",
+        "友希那：「嗯，朝著更高的頂點前進吧，紗夜。」"
+      ]
+    },
+    {
+      "id": "yukina_rinko",
+      "title": "友希那 × 燐子",
+      "members": ["yukina", "rinko"],
+      "color": "#9988EE",
+      "quotes": [
+        "友希那：「燐子的鋼琴音色，總能讓我的歌聲更加澄澈。」",
+        "燐子：「能為友希那桑伴奏，是我的榮幸……」"
+      ]
+    },
+    {
+      "id": "sayo_lisa",
+      "title": "紗夜 × 莉莎",
+      "members": ["sayo", "lisa"],
+      "color": "#77AACC",
+      "quotes": [
+        "莉莎：「紗夜別皺眉啦，喝口紅茶放鬆一下肩膀吧♪」",
+        "紗夜：「……謝謝妳，今井同學，確實輕鬆了不少。」"
+      ]
+    },
+    {
+      "id": "lisa_ako",
+      "title": "莉莎 × 亞子",
+      "members": ["lisa", "ako"],
+      "color": "#DD66BB",
+      "quotes": [
+        "亞子：「莉莎姊今天做的餅乾也超好吃的！」",
+        "莉莎：「亞子喜歡的話多吃一點，等等練團才有力氣喔♪」"
+      ]
+    },
+    {
+      "id": "kokoro_michelle",
+      "title": "心 × 米歇爾",
+      "members": ["kokoro", "michelle"],
+      "color": "#FFCC33",
+      "quotes": [
+        "心：「米歇爾！今天也要讓全世界充滿笑容喔♪」",
+        "米歇爾：「好啦好啦，心，別衝太快摔倒了……」",
+        "「Happy! Lucky! Smile! Yay!」"
+      ]
+    },
+    {
+      "id": "kaoru_kanon",
+      "title": "薰 × 花音",
+      "members": ["kaoru", "kanon"],
+      "color": "#99BBFF",
+      "quotes": [
+        "薰：「迷途的小貓咪，讓我為妳指引方向吧。」",
+        "花音：「嗚欸！？謝謝薰桑……可是我又迷路了……」"
+      ]
+    },
+    {
+      "id": "kokoro_hagumi",
+      "title": "心 × 育美",
+      "members": ["kokoro", "hagumi"],
+      "color": "#FF9944",
+      "quotes": [
+        "育美：「心！我們去買可樂餅邊走邊吃吧！」",
+        "心：「好主意！一定會變得超開心的♪」"
+      ]
+    },
+    {
+      "id": "kokoro_kaoru",
+      "title": "心 × 薰",
+      "members": ["kokoro", "kaoru"],
+      "color": "#EEAAFF",
+      "quotes": [
+        "薰：「啊，這正是夢幻般閃耀的瞬間呢……」",
+        "心：「雖然不太懂，但聽起來一定超有趣的！」"
+      ]
+    },
+    {
+      "id": "kokoro_kanon",
+      "title": "心 × 花音",
+      "members": ["kokoro", "kanon"],
+      "color": "#FFD466",
+      "quotes": [
+        "心：「花音！我們去海邊找水母一起開演唱會吧！」",
+        "花音：「嗚欸！？不、不過大家一起的話好像也很開心呢♪」"
+      ]
+    },
+    {
+      "id": "hagumi_michelle",
+      "title": "育美 × 米歇爾",
+      "members": ["hagumi", "michelle"],
+      "color": "#FFAA77",
+      "quotes": [
+        "育美：「米歇爾最溫柔了，幫我接住這顆壘球吧！」",
+        "米歇爾：「等一下育美，這身裝備可沒辦法飛撲接球啊……」"
+      ]
+    },
+    {
+      "id": "kanon_michelle",
+      "title": "花音 × 米歇爾",
+      "members": ["kanon", "michelle"],
+      "color": "#88CCEE",
+      "quotes": [
+        "花音：「呼……今天也發生了好多大冒險呢。」",
+        "米歇爾：「辛苦了花音，我們先坐下來喝杯茶喘口氣吧。」"
+      ]
+    },
+    {
+      "id": "mashiro_touko",
+      "title": "真白 × 透子",
+      "members": ["mashiro", "touko"],
+      "color": "#66BBFF",
+      "quotes": [
+        "透子：「小白！這套舞台裝超適合妳的，快拍一張！」",
+        "真白：「透子醬，謝謝妳總是鼓勵我向前邁進。」"
+      ]
+    },
+    {
+      "id": "mashiro_rui",
+      "title": "真白 × 瑠唯",
+      "members": ["mashiro", "rui"],
+      "color": "#77AADD",
+      "quotes": [
+        "瑠唯：「倉田同學的歌聲，確實擁有改變羽翼的力量。」",
+        "真白：「八潮同學……我會繼續唱出屬於我們的歌！」"
+      ]
+    },
+    {
+      "id": "nanami_tsukushi",
+      "title": "七深 × 筑紫",
+      "members": ["nanami", "tsukushi"],
+      "color": "#FF99AA",
+      "quotes": [
+        "筑紫：「身為隊長，練習進度就放心交給我吧！」",
+        "七深：「小筑紫好可靠～像普通的女高中生一樣真棒呢♪」"
+      ]
+    },
+    {
+      "id": "mashiro_nanami",
+      "title": "真白 × 七深",
+      "members": ["mashiro", "nanami"],
+      "color": "#99CCFF",
+      "quotes": [
+        "七深：「小白寫的歌詞好有故事感喔，我也畫了插圖♪」",
+        "真白：「哇，七深醬畫得太漂亮了！」"
+      ]
+    },
+    {
+      "id": "mashiro_tsukushi",
+      "title": "真白 × 筑紫",
+      "members": ["mashiro", "tsukushi"],
+      "color": "#EE99BB",
+      "quotes": [
+        "筑紫：「小白別緊張，今天也一起微笑著上台吧！」",
+        "真白：「嗯！有筑紫醬在，我就安心多了。」"
+      ]
+    },
+    {
+      "id": "touko_nanami",
+      "title": "透子 × 七深",
+      "members": ["touko", "nanami"],
+      "color": "#FFAA99",
+      "quotes": [
+        "透子：「七深，下次我們一起去逛原宿的新店吧！」",
+        "七深：「好耶～這就是普通女高中生的放學日常呢♪」"
+      ]
+    },
+    {
+      "id": "touko_rui",
+      "title": "透子 × 瑠唯",
+      "members": ["touko", "rui"],
+      "color": "#88BBEE",
+      "quotes": [
+        "透子：「瑠唯，偶爾也別只看效率，跟著心情彈看看嘛！」",
+        "瑠唯：「……桐谷同學那份直率，確實總能打破僵局。」"
+      ]
+    },
+    {
+      "id": "tsukushi_rui",
+      "title": "筑紫 × 瑠唯",
+      "members": ["tsukushi", "rui"],
+      "color": "#BB99EE",
+      "quotes": [
+        "筑紫：「瑠唯，今天的練習時間表我已經排好了喔！」",
+        "瑠唯：「很周全的安排，辛苦妳了，二葉同學。」"
+      ]
+    },
+    {
+      "id": "chu2_pareo",
+      "title": "CHU² × PAREO",
+      "members": ["chu2", "pareo"],
+      "color": "#44EEFF",
+      "quotes": [
+        "PAREO：「CHU²大人是最棒的製作人！PAREO永遠追隨您！」",
+        "CHU²：「Hmph! 當然囉，PAREO，準備好震撼全場吧！」"
+      ]
+    },
+    {
+      "id": "layer_lock",
+      "title": "LAYER × LOCK",
+      "members": ["layer", "lock"],
+      "color": "#33DDCC",
+      "quotes": [
+        "LOCK：「LAYER小姐的歌聲好震撼，我會全力跟上吉他節奏！」",
+        "LAYER：「六花，放開手去彈吧，妳的吉他最棒了。」"
+      ]
+    },
+    {
+      "id": "masking_lock",
+      "title": "MASKING × LOCK",
+      "members": ["masking", "lock"],
+      "color": "#EEBB44",
+      "quotes": [
+        "MASKING：「六花，練完團一起去吃碗熱騰騰的拉麵吧！」",
+        "LOCK：「好、好的！謝謝益木學姊！」"
+      ]
+    },
+    {
+      "id": "layer_masking",
+      "title": "LAYER × MASKING",
+      "members": ["layer", "masking"],
+      "color": "#CC8844",
+      "quotes": [
+        "MASKING：「瑞依，今晚的音場熱血到不行啊！」",
+        "LAYER：「益木的鼓點一落下來，整個舞台都燃起來了。」"
+      ]
+    },
+    {
+      "id": "layer_chu2",
+      "title": "LAYER × CHU²",
+      "members": ["layer", "chu2"],
+      "color": "#44CCEE",
+      "quotes": [
+        "CHU²：「LAYER，用妳最強的歌聲征服全場吧！」",
+        "LAYER：「交給我吧，CHU²，不會辜負妳寫的曲子。」"
+      ]
+    },
+    {
+      "id": "masking_pareo",
+      "title": "MASKING × PAREO",
+      "members": ["masking", "pareo"],
+      "color": "#FFAAEE",
+      "quotes": [
+        "PAREO：「益木小姐做的戚風蛋糕超可愛又美味♪」",
+        "MASKING：「哈哈，喜歡的話下次再烤給大家吃！」"
+      ]
+    },
+    {
+      "id": "lock_pareo",
+      "title": "LOCK × PAREO",
+      "members": ["lock", "pareo"],
+      "color": "#88FFEE",
+      "quotes": [
+        "PAREO：「六花醬，我們同輩組今天也要全力閃耀喔♪」",
+        "LOCK：「嗯！一起把最強的演出帶給大家！」"
+      ]
+    },
+    {
+      "id": "chu2_lock",
+      "title": "CHU² × LOCK",
+      "members": ["chu2", "lock"],
+      "color": "#55EECC",
+      "quotes": [
+        "CHU²：「LOCK，我就知道妳的吉他絕對沒看走眼！」",
+        "LOCK：「謝謝 CHU²！我會繼續精進的！」"
+      ]
+    },
+    {
+      "id": "tomori_anon",
+      "title": "高松燈 × 千早愛音",
+      "members": ["tomori", "anon"],
+      "color": "#FF88AA",
+      "quotes": [
+        "愛音：「燈，沒事的！迷茫也沒關係，我們一起走吧！」",
+        "燈：「愛音醬……謝謝妳總是拉著我的手。」",
+        "「一輩子和我一起組樂團嗎？」"
+      ]
+    },
+    {
+      "id": "tomori_taki",
+      "title": "高松燈 × 椎名立希",
+      "members": ["tomori", "taki"],
+      "color": "#7788CC",
+      "quotes": [
+        "立希：「燈寫的歌詞才沒有奇怪，我……我很喜歡。」",
+        "燈：「立希醬，謝謝妳幫我把心情變成旋律。」"
+      ]
+    },
+    {
+      "id": "anon_soyo",
+      "title": "千早愛音 × 長崎爽世",
+      "members": ["anon", "soyo"],
+      "color": "#FFCC88",
+      "quotes": [
+        "愛音：「爽世～今天的衣服也超有氣質，一起去逛街嘛♪」",
+        "爽世：「真是拿愛音醬沒辦法呢……就陪妳一下吧。」"
+      ]
+    },
+    {
+      "id": "soyo_taki",
+      "title": "長崎爽世 × 椎名立希",
+      "members": ["soyo", "taki"],
+      "color": "#AABB88",
+      "quotes": [
+        "立希：「爽世，這段貝斯線我們再對一次節拍。」",
+        "爽世：「我知道了，立希醬也別太緊繃喔。」"
+      ]
+    },
+    {
+      "id": "tomori_rana",
+      "title": "高松燈 × 要樂奈",
+      "members": ["tomori", "rana"],
+      "color": "#77DDCC",
+      "quotes": [
+        "樂奈：「有趣的女人，一起彈吉他。」",
+        "燈：「樂奈醬的吉他聲，就像陽光一樣溫暖。」"
+      ]
+    },
+    {
+      "id": "tomori_soyo",
+      "title": "高松燈 × 長崎爽世",
+      "members": ["tomori", "soyo"],
+      "color": "#BBCCAA",
+      "quotes": [
+        "爽世：「燈，能再一次聽見妳的歌聲，真的很讓人安心呢。」",
+        "燈：「爽世醬……以後也請一直一起走下去。」"
+      ]
+    },
+    {
+      "id": "anon_taki",
+      "title": "千早愛音 × 椎名立希",
+      "members": ["anon", "taki"],
+      "color": "#CC88BB",
+      "quotes": [
+        "立希：「愛音，這段吉他的和弦我已經標好重點了，拿去練。」",
+        "愛音：「哇～立希其實超溫柔的嘛！謝啦♪」"
+      ]
+    },
+    {
+      "id": "anon_rana",
+      "title": "千早愛音 × 要樂奈",
+      "members": ["anon", "rana"],
+      "color": "#FFAA99",
+      "quotes": [
+        "愛音：「樂奈～雙吉他合奏這段要記得跟我對一下拍子喔！」",
+        "樂奈：「嗯，抹茶芭菲。」"
+      ]
+    },
+    {
+      "id": "soyo_rana",
+      "title": "長崎爽世 × 要樂奈",
+      "members": ["soyo", "rana"],
+      "color": "#AADD99",
+      "quotes": [
+        "爽世：「樂奈醬，練完團就去吃妳最喜歡的抹茶甜點吧。」",
+        "樂奈：「最喜歡了。」"
+      ]
+    },
+    {
+      "id": "taki_rana",
+      "title": "椎名立希 × 要樂奈",
+      "members": ["taki", "rana"],
+      "color": "#88BBAA",
+      "quotes": [
+        "立希：「真是的……好啦，抹茶芭菲只請這一次喔。」",
+        "樂奈：「立希是好人。」"
+      ]
+    },
+    {
+      "id": "sakiko_uika",
+      "title": "豐川祥子 × 三角初華",
+      "members": ["sakiko", "uika"],
+      "color": "#CC5577",
+      "quotes": [
+        "初華：「小祥，無論發生什麼事，我都會陪在妳身邊的。」",
+        "祥子：「初華……謝謝妳一直守護著這份約定。」",
+        "「歡迎來到 Ave Mujica 的世界。」"
+      ]
+    },
+    {
+      "id": "sakiko_mutsumi",
+      "title": "豐川祥子 × 若葉睦",
+      "members": ["sakiko", "mutsumi"],
+      "color": "#88AA99",
+      "quotes": [
+        "睦：「小祥，今天也可以一起練習嗎？」",
+        "祥子：「嗯，睦。有妳在身邊真是太好了。」"
+      ]
+    },
+    {
+      "id": "umiri_nyamu",
+      "title": "八幡海鈴 × 祐天寺若麥",
+      "members": ["umiri", "nyamu"],
+      "color": "#CC66AA",
+      "quotes": [
+        "若麥：「海鈴，我們這組節奏組的默契超棒的對吧♪」",
+        "海鈴：「嗯，祐天寺同學的鼓點確實很有爆發力。」"
+      ]
+    },
+    {
+      "id": "mutsumi_mortis_doll",
+      "title": "若葉睦 × Mortis人偶",
+      "members": ["mutsumi", "mortis_doll"],
+      "color": "#AA7788",
+      "quotes": [
+        "睦：「……一直在身邊陪著我呢。」",
+        "「靜靜地坐在舞台一隅的可愛人偶。」"
+      ]
+    },
+    {
+      "id": "sakiko_umiri",
+      "title": "豐川祥子 × 八幡海鈴",
+      "members": ["sakiko", "umiri"],
+      "color": "#6688AA",
+      "quotes": [
+        "海鈴：「曲譜都已經背熟了，隨時可以開始彩排。」",
+        "祥子：「不愧是海鈴，最令人信賴的貝斯手。」"
+      ]
+    },
+    {
+      "id": "sakiko_nyamu",
+      "title": "豐川祥子 × 祐天寺若麥",
+      "members": ["sakiko", "nyamu"],
+      "color": "#BB5588",
+      "quotes": [
+        "若麥：「這場演出的話題度，就交給專業的若麥親吧♪」",
+        "祥子：「期待妳在舞台上的表現，祐天寺同學。」"
+      ]
+    },
+    {
+      "id": "uika_mutsumi",
+      "title": "三角初華 × 若葉睦",
+      "members": ["uika", "mutsumi"],
+      "color": "#AABB88",
+      "quotes": [
+        "初華：「睦醬累了的話，可以在這裡稍微靠著休息喔。」",
+        "睦：「……嗯，謝謝初華。」"
+      ]
+    },
+    {
+      "id": "uika_umiri",
+      "title": "三角初華 × 八幡海鈴",
+      "members": ["uika", "umiri"],
+      "color": "#7799BB",
+      "quotes": [
+        "海鈴：「三角同學，剛才在班上抄的筆記借妳看。」",
+        "初華：「哇，海鈴每次都這麼幫我，真的太感謝了♪」"
+      ]
+    },
+    {
+      "id": "uika_nyamu",
+      "title": "三角初華 × 祐天寺若麥",
+      "members": ["uika", "nyamu"],
+      "color": "#EE88AA",
+      "quotes": [
+        "若麥：「初華的舞台妝容我也來幫忙微調一下吧♪」",
+        "初華：「真的嗎？謝謝若麥醬，好期待喔！」"
+      ]
+    },
+    {
+      "id": "mutsumi_umiri",
+      "title": "若葉睦 × 八幡海鈴",
+      "members": ["mutsumi", "umiri"],
+      "color": "#669988",
+      "quotes": [
+        "海鈴：「若葉同學，這段低音過門我們對一下拍子。」",
+        "睦：「嗯，好。」"
+      ]
+    },
+    {
+      "id": "mutsumi_nyamu",
+      "title": "若葉睦 × 祐天寺若麥",
+      "members": ["mutsumi", "nyamu"],
+      "color": "#BB88AA",
+      "quotes": [
+        "若麥：「小睦的吉他音色越來越有魅力了耶♪」",
+        "睦：「……謝謝。」"
+      ]
+    },
+    {
+      "id": "mana_uika",
+      "title": "真奈 × 初華（sumimi）",
+      "members": ["mana", "uika"],
+      "color": "#FFAA55",
+      "quotes": [
+        "真奈：「初華醬！今天的 sumimi 舞台也要閃閃發亮喔♪」",
+        "初華：「嗯！和真奈一起唱歌總是很開心！」",
+        "「這裡是 sumimi！甜甜圈時間到囉♪」"
+      ]
+    },
+    {
+      "id": "arale_nonoka",
+      "title": "仲町阿拉蕾 × 宮永野乃花",
+      "members": ["arale", "nonoka"],
+      "color": "#FF77CC",
+      "quotes": [
+        "阿拉蕾：「野乃花！今天的直播演出也要全力嗨起來！」",
+        "野乃花：「阿拉蕾衝太快啦，吉他音色先調好喔♪」"
+      ]
+    },
+    {
+      "id": "ritsu_miyako",
+      "title": "峰月律 × 藤都子",
+      "members": ["ritsu", "miyako"],
+      "color": "#AA99FF",
+      "quotes": [
+        "律：「都子的鍵盤聲讓整個編曲都夢幻起來了呢。」",
+        "都子：「律的吉他也是喔，我們再試一次這段合奏吧♪」"
+      ]
+    },
+    {
+      "id": "arale_yuno",
+      "title": "仲町阿拉蕾 × 千石由乃",
+      "members": ["arale", "yuno"],
+      "color": "#FF88DD",
+      "quotes": [
+        "由乃：「阿拉蕾，這次的演出設計我準備了新點子喔！」",
+        "阿拉蕾：「不愧是由乃！夢限大MewType 衝呀！」"
+      ]
+    },
+    {
+      "id": "arale_ritsu",
+      "title": "仲町阿拉蕾 × 峰月律",
+      "members": ["arale", "ritsu"],
+      "color": "#FF88BB",
+      "quotes": [
+        "阿拉蕾：「律的吉他獨奏超酷的，下次教我幾招嘛！」",
+        "律：「呵呵，阿拉蕾有興趣的話隨時都可以喔♪」"
+      ]
+    },
+    {
+      "id": "arale_miyako",
+      "title": "仲町阿拉蕾 × 藤都子",
+      "members": ["arale", "miyako"],
+      "color": "#DD99EE",
+      "quotes": [
+        "都子：「阿拉蕾的歌聲總是帶著滿滿的能量呢。」",
+        "阿拉蕾：「因為和都子大家在一起最開心啦♪」"
+      ]
+    },
+    {
+      "id": "nonoka_ritsu",
+      "title": "宮永野乃花 × 峰月律",
+      "members": ["nonoka", "ritsu"],
+      "color": "#88CCFF",
+      "quotes": [
+        "野乃花：「雙吉他合奏這段，我們把音色融合得更漂亮吧！」",
+        "律：「嗯，這個共鳴感太棒了♪」"
+      ]
+    },
+    {
+      "id": "nonoka_miyako",
+      "title": "宮永野乃花 × 藤都子",
+      "members": ["nonoka", "miyako"],
+      "color": "#BBAAFF",
+      "quotes": [
+        "都子：「野乃花，這段副歌的旋律改這樣覺得如何？」",
+        "野乃花：「好溫柔的進行！唱起來一定超棒！」"
+      ]
+    },
+    {
+      "id": "nonoka_yuno",
+      "title": "宮永野乃花 × 千石由乃",
+      "members": ["nonoka", "yuno"],
+      "color": "#EE99DD",
+      "quotes": [
+        "由乃：「野乃花今天的穿搭也很有層次感喔♪」",
+        "野乃花：「嘿嘿，謝謝由乃的稱讚！」"
+      ]
+    },
+    {
+      "id": "ritsu_yuno",
+      "title": "峰月律 × 千石由乃",
+      "members": ["ritsu", "yuno"],
+      "color": "#AA88EE",
+      "quotes": [
+        "律：「由乃每次都能把整個舞台的氛圍抓得恰到好處。」",
+        "由乃：「因為大家的音樂給我很多靈感嘛♪」"
+      ]
+    },
+    {
+      "id": "miyako_yuno",
+      "title": "藤都子 × 千石由乃",
+      "members": ["miyako", "yuno"],
+      "color": "#CC99FF",
+      "quotes": [
+        "都子：「由乃，下一場演出的視覺主題一起討論吧。」",
+        "由乃：「好呀，把夢幻的感覺全部放進去♪」"
+      ]
+    },
+    {
+      "id": "taki_umiri",
+      "title": "椎名立希 × 八幡海鈴",
+      "members": ["taki", "umiri"],
+      "color": "#557799",
+      "quotes": [
+        "海鈴：「立希同學，今天也辛苦了，要喝一罐飲料嗎？」",
+        "立希：「……謝了，海鈴。妳倒是總是很從容啊。」"
+      ]
+    },
+    {
+      "id": "tomori_sakiko",
+      "title": "高松燈 × 豐川祥子",
+      "members": ["tomori", "sakiko"],
+      "color": "#88BBDD",
+      "quotes": [
+        "燈：「祥醬……即使迷失方向，我也想把這份心意唱出來。」",
+        "祥子：「……燈寫的詩，一直都是最真摯的。」"
+      ]
+    },
+    {
+      "id": "soyo_mutsumi",
+      "title": "長崎爽世 × 若葉睦",
+      "members": ["soyo", "mutsumi"],
+      "color": "#99CC99",
+      "quotes": [
+        "睦：「小爽……妳看起來好像有精神一點了。」",
+        "爽世：「睦……謝謝妳一直都這麼關心我。」"
+      ]
+    },
+    {
+      "id": "tomori_uika",
+      "title": "高松燈 × 三角初華",
+      "members": ["tomori", "uika"],
+      "color": "#99BBEE",
+      "quotes": [
+        "初華：「燈醬也喜歡看星星嗎？今晚的夜空很美呢。」",
+        "燈：「嗯……和初華一起看星空，感覺很安心。」"
+      ]
+    },
+    {
+      "id": "anon_sakiko",
+      "title": "千早愛音 × 豐川祥子",
+      "members": ["anon", "sakiko"],
+      "color": "#CC99BB",
+      "quotes": [
+        "愛音：「祥子同學的鋼琴真的超厲害耶！」",
+        "祥子：「……千早同學的開朗，某種程度上也很令人佩服呢。」"
+      ]
+    },
+    {
+      "id": "anon_mutsumi",
+      "title": "千早愛音 × 若葉睦",
+      "members": ["anon", "mutsumi"],
+      "color": "#99CCBB",
+      "quotes": [
+        "愛音：「睦醬，這間店的新口味甜點超人氣喔，要試試嗎？」",
+        "睦：「……嗯，看起來很好吃。」"
+      ]
+    },
+    {
+      "id": "soyo_sakiko",
+      "title": "長崎爽世 × 豐川祥子",
+      "members": ["soyo", "sakiko"],
+      "color": "#99AACC",
+      "quotes": [
+        "爽世：「祥子，最近有好好照顧自己嗎？」",
+        "祥子：「嗯……謝謝妳的關心，爽世。」"
+      ]
+    },
+    {
+      "id": "taki_sakiko",
+      "title": "椎名立希 × 豐川祥子",
+      "members": ["taki", "sakiko"],
+      "color": "#7788BB",
+      "quotes": [
+        "立希：「妳寫的曲子還是那麼有迫力啊。」",
+        "祥子：「立希同學的鼓聲也比過去更加堅定了呢。」"
+      ]
+    },
+    {
+      "id": "taki_mutsumi",
+      "title": "椎名立希 × 若葉睦",
+      "members": ["taki", "mutsumi"],
+      "color": "#88AA99",
+      "quotes": [
+        "立希：「……妳有什麼想說的話，慢慢講也沒關係。」",
+        "睦：「嗯，立希很溫柔。」"
+      ]
+    },
+    {
+      "id": "rana_mutsumi",
+      "title": "要樂奈 × 若葉睦",
+      "members": ["rana", "mutsumi"],
+      "color": "#66BB99",
+      "quotes": [
+        "樂奈：「很會彈吉他的孩子。」",
+        "睦：「……妳的吉他聲，很自由。」"
+      ]
+    },
+    {
+      "id": "anon_uika",
+      "title": "千早愛音 × 三角初華",
+      "members": ["anon", "uika"],
+      "color": "#FFBB99",
+      "quotes": [
+        "愛音：「初華醬在舞台上唱歌的樣子超閃耀的♪」",
+        "初華：「謝謝愛音醬，妳們的現場演出也非常棒喔！」"
+      ]
+    },
+    {
+      "id": "soyo_uika",
+      "title": "長崎爽世 × 三角初華",
+      "members": ["soyo", "uika"],
+      "color": "#DDCC99",
+      "quotes": [
+        "爽世：「初華同學的歌聲溫柔又清亮呢。」",
+        "初華：「謝謝爽世同學，有機會真想一起喝杯茶聊天♪」"
+      ]
+    },
+    {
+      "id": "chisato_kanon",
+      "title": "千聖 × 花音",
+      "members": ["chisato", "kanon"],
+      "color": "#FFEE88",
+      "quotes": [
+        "千聖：「花音，今天要不要一起去喝下午茶？」",
+        "花音：「好呀，能和千聖醬聊天最放鬆了♪」"
+      ]
+    },
+    {
+      "id": "sayo_tsugumi",
+      "title": "紗夜 × 鶇",
+      "members": ["sayo", "tsugumi"],
+      "color": "#66BBAA",
+      "quotes": [
+        "紗夜：「羽澤同學，上次教的餅乾配方我又練習了一次。」",
+        "鶇：「冰川學姊好認真！一定會非常好吃的♪」"
+      ]
+    },
+    {
+      "id": "yukina_ran",
+      "title": "友希那 × 蘭",
+      "members": ["yukina", "ran"],
+      "color": "#BB4488",
+      "quotes": [
+        "友希那：「美竹同學，下次舞台上也用音樂決勝負吧。」",
+        "蘭：「正合我意，我們不會輸給 Roselia 的。」"
+      ]
+    },
+    {
+      "id": "tomoe_ako",
+      "title": "巴 × 亞子（宇田川姊妹）",
+      "members": ["tomoe", "ako"],
+      "color": "#DD4477",
+      "quotes": [
+        "亞子：「姊姊最帥氣了！亞子也要變成超厲害的鼓手！」",
+        "巴：「哈哈，亞子現在已經很棒囉！」"
+      ]
+    },
+    {
+      "id": "kaoru_chisato",
+      "title": "薰 × 千聖",
+      "members": ["kaoru", "chisato"],
+      "color": "#CC88FF",
+      "quotes": [
+        "薰：「啊，小千！今天的妳也如夢幻般耀眼呢。」",
+        "千聖：「薰君，拜託別在大家面前這樣叫我啦……」"
+      ]
+    },
+    {
+      "id": "layer_tae",
+      "title": "LAYER × 多惠",
+      "members": ["layer", "tae"],
+      "color": "#5588EE",
+      "quotes": [
+        "多惠：「瑞依！好久沒一起並肩彈琴了呢♪」",
+        "LAYER：「多惠，無論走多遠，我們還是會用音樂重逢的。」"
+      ]
+    },
+    {
+      "id": "kasumi_kokoro",
+      "title": "香澄 × 心",
+      "members": ["kasumi", "kokoro"],
+      "color": "#FFAA44",
+      "quotes": [
+        "香澄：「和小弦卷在一起，感覺隨時都會發生超閃耀的事！」",
+        "心：「對呀香澄！我們一起讓大家都露出笑容吧♪」"
+      ]
+    },
+    {
+      "id": "kasumi_yukina",
+      "title": "香澄 × 友希那",
+      "members": ["kasumi", "yukina"],
+      "color": "#AA55DD",
+      "quotes": [
+        "香澄：「友希那桑的歌聲真的好帥氣、好閃閃發亮！」",
+        "友希那：「戶山同學的歌聲，也有屬於妳自己獨一無二的溫暖。」"
+      ]
+    },
+    {
+      "id": "kasumi_mashiro",
+      "title": "香澄 × 真白",
+      "members": ["kasumi", "mashiro"],
+      "color": "#88BBFF",
+      "quotes": [
+        "真白：「香澄前輩，我一直都很憧憬 Poppin'Party 的演出！」",
+        "香澄：「真白醬的歌聲也超級閃耀喔，一起加油吧♪」"
+      ]
+    },
+    {
+      "id": "kasumi_lock",
+      "title": "香澄 × LOCK",
+      "members": ["kasumi", "lock"],
+      "color": "#66DDCC",
+      "quotes": [
+        "LOCK：「香澄學姊！聽了妳們的歌，我才鼓起勇氣開始彈吉他的！」",
+        "香澄：「六花醬太厲害了，現在妳在舞台上也超耀眼喔♪」"
+      ]
+    },
+    {
+      "id": "arisa_chisato",
+      "title": "有咲 × 千聖",
+      "members": ["arisa", "chisato"],
+      "color": "#EEDD88",
+      "quotes": [
+        "千聖：「有咲醬，我們兩個團裡似乎都有讓人操心的夥伴呢。」",
+        "有咲：「真是太懂了……喝杯紅茶喘口氣吧。」"
+      ]
+    },
+    {
+      "id": "saaya_tsugumi",
+      "title": "沙綾 × 鶇",
+      "members": ["saaya", "tsugumi"],
+      "color": "#FFCC88",
+      "quotes": [
+        "沙綾：「小鶇，下次來交換山吹麵包店和羽澤咖啡店的新點子吧♪」",
+        "鶇：「好主意！一定會做出超受歡迎的聯名點心！」"
+      ]
+    },
+    {
+      "id": "saaya_lisa",
+      "title": "沙綾 × 莉莎",
+      "members": ["saaya", "lisa"],
+      "color": "#FF99AA",
+      "quotes": [
+        "莉莎：「沙綾，我新研究了一款手工餅乾，快來幫我試吃♪」",
+        "沙綾：「哇～莉莎的手藝真的每次都讓人驚豔呢！」"
+      ]
+    },
+    {
+      "id": "tae_rana",
+      "title": "多惠 × 樂奈",
+      "members": ["tae", "rana"],
+      "color": "#66CCBB",
+      "quotes": [
+        "多惠：「樂奈的吉他聲像小貓在屋頂上散步一樣自由呢♪」",
+        "樂奈：「多惠，有趣的吉他。」"
+      ]
+    },
+    {
+      "id": "rimi_kanon",
+      "title": "里美 × 花音",
+      "members": ["rimi", "kanon"],
+      "color": "#AADDFF",
+      "quotes": [
+        "里美：「花音桑，這家店的水母造型甜點好可愛喔♪」",
+        "花音：「哇，真的耶！我們一起分著吃吧！」"
+      ]
+    },
+    {
+      "id": "moca_lisa",
+      "title": "摩卡 × 莉莎",
+      "members": ["moca", "lisa"],
+      "color": "#BBAAEE",
+      "quotes": [
+        "摩卡：「莉莎姊～今天打工結束後也去吃甜點吧♪」",
+        "莉莎：「好呀摩卡，辛苦妳今天也一起顧店囉！」"
+      ]
+    },
+    {
+      "id": "himari_kaoru",
+      "title": "緋瑪麗 × 薰",
+      "members": ["himari", "kaoru"],
+      "color": "#DD88FF",
+      "quotes": [
+        "薰：「喔，可愛的緋瑪麗，今天的妳也充滿朝氣呢。」",
+        "緋瑪麗：「哇啊～薰桑今天也還是好帥氣、好夢幻喔！！」"
+      ]
+    },
+    {
+      "id": "tomoe_masking",
+      "title": "巴 × MASKING",
+      "members": ["tomoe", "masking"],
+      "color": "#EE6644",
+      "quotes": [
+        "巴：「益木！那家新開的拉麵店超讚，改天一起去吃吧！」",
+        "MASKING：「正合我意！鼓手之間就該用拉麵交流！」"
+      ]
+    },
+    {
+      "id": "aya_kanon",
+      "title": "彩 × 花音",
+      "members": ["aya", "kanon"],
+      "color": "#FFAACC",
+      "quotes": [
+        "彩：「花音醬，今天的速食店打工也辛苦了♪」",
+        "花音：「彩醬也是喔，有妳一起輪班真的很安心！」"
+      ]
+    },
+    {
+      "id": "aya_pareo",
+      "title": "彩 × PAREO",
+      "members": ["aya", "pareo"],
+      "color": "#FF99DD",
+      "quotes": [
+        "PAREO：「彩醬！！Pastel＊Palettes 是 PAREO 永遠的憧憬♪」",
+        "彩：「謝謝 PAREO 醬！我也最喜歡妳在舞台上閃耀的樣子了！」"
+      ]
+    },
+    {
+      "id": "eve_kasumi",
+      "title": "伊芙 × 香澄",
+      "members": ["eve", "kasumi"],
+      "color": "#FFCC99",
+      "quotes": [
+        "伊芙：「香澄小姐的閃閃發亮之心，真是太武士道了！」",
+        "香澄：「伊芙醬的武士道也超酷、超讓人心跳不已的！」"
+      ]
+    },
+    {
+      "id": "maya_masking",
+      "title": "麻彌 × MASKING",
+      "members": ["maya", "masking"],
+      "color": "#AA9966",
+      "quotes": [
+        "麻彌：「益木小姐這套雙踏的回饋感太棒了，呼呵呵♪」",
+        "MASKING：「哈哈，麻彌對鼓組真的超專業的！」"
+      ]
+    },
+    {
+      "id": "yukina_layer",
+      "title": "友希那 × LAYER",
+      "members": ["yukina", "layer"],
+      "color": "#5588DD",
+      "quotes": [
+        "LAYER：「友希那的歌聲總能激起我全力以赴的鬥志。」",
+        "友希那：「妳也是，和瑞依同台演出從來不會讓人失望。」"
+      ]
+    },
+    {
+      "id": "rinko_kanon",
+      "title": "燐子 × 花音",
+      "members": ["rinko", "kanon"],
+      "color": "#99AAFF",
+      "quotes": [
+        "燐子：「花音桑，這杯洋甘菊花茶很香，請用……」",
+        "花音：「謝謝燐子醬，能和妳靜靜聊天真的好治癒喔♪」"
+      ]
+    },
+    {
+      "id": "ako_lock",
+      "title": "亞子 × LOCK",
+      "members": ["ako", "lock"],
+      "color": "#88CCFF",
+      "quotes": [
+        "亞子：「六花醬！等等放學我們一起去 Live House 逛逛吧！」",
+        "LOCK：「好呀亞子醬，我最喜歡聽妳聊 Roselia 的演出了♪」"
+      ]
+    },
+    {
+      "id": "kokoro_pareo",
+      "title": "心 × PAREO",
+      "members": ["kokoro", "pareo"],
+      "color": "#FFCCEE",
+      "quotes": [
+        "心：「PAREO 的頭髮顏色像彩虹一樣，大家看到一定會笑起來！」",
+        "PAREO：「哇啊～弦卷小姐的笑容真的充滿魔力呢♪」"
+      ]
+    },
+    {
+      "id": "touko_lisa",
+      "title": "透子 × 莉莎",
+      "members": ["touko", "lisa"],
+      "color": "#FF88BB",
+      "quotes": [
+        "透子：「莉莎學姊的美甲超時尚！下次也教我怎麼搭配吧♪」",
+        "莉莎：「沒問題呀透子，妳的流行敏銳度也超棒的喔！」"
+      ]
+    },
+    {
+      "id": "mygo_trio_guitar_vocal",
+      "title": "燈 × 愛音 × 樂奈",
+      "members": ["tomori", "anon", "rana"],
+      "color": "#55AADD",
+      "quotes": [
+        "「迷途之子也能一起向前邁進♪」",
+        "「今晚的 Live 也把心聲傳達出去吧！」"
+      ]
+    },
+    {
+      "id": "starlight_trio",
+      "title": "高松燈 × 豐川祥子 × 三角初華",
+      "members": ["tomori", "sakiko", "uika"],
+      "color": "#99CCFF",
+      "quotes": [
+        "「在同一片星空下，各自的旋律靜靜交會。」"
+      ]
+    },
+    {
+      "id": "sisters_quartet",
+      "title": "冰川雙子 × 宇田川姊妹",
+      "members": ["sayo", "hina", "tomoe", "ako"],
+      "radius": 3.0,
+      "color": "#66DDCC",
+      "quotes": [
+        "「溫馨的姊妹茶會時間！大家今天也都感情超好♪」"
+      ]
+    },
+    {
+      "id": "tomori_kasumi",
+      "title": "高松燈 × 戶山香澄",
+      "members": ["tomori", "kasumi"],
+      "color": "#FF77AA",
+      "quotes": [
+        "香澄：「燈醬！剛才的演出超棒的，有閃閃發亮的感覺喔♪」",
+        "燈：「香澄小姐……能和 Poppin'Party 同台，真的非常謝謝妳們。」",
+        "「Divide/Unite！跨越世代的歌聲一起唱響吧♪」"
+      ]
+    },
+    {
+      "id": "anon_kasumi",
+      "title": "千早愛音 × 戶山香澄",
+      "members": ["anon", "kasumi"],
+      "color": "#FF88BB",
+      "quotes": [
+        "愛音：「香澄前輩！演出結束後可以跟我們拍張合照嗎♪」",
+        "香澄：「當然好呀！大家一起比出閃閃發亮的姿勢吧！」"
+      ]
+    },
+    {
+      "id": "anon_tae",
+      "title": "千早愛音 × 花園多惠",
+      "members": ["anon", "tae"],
+      "color": "#77AAFF",
+      "quotes": [
+        "多惠：「愛音的吉他音色越來越有自己的味道了呢♪」",
+        "愛音：「真的嗎！？能被多惠前輩稱讚超開心的！」"
+      ]
+    },
+    {
+      "id": "taki_ran",
+      "title": "椎名立希 × 美竹蘭",
+      "members": ["taki", "ran"],
+      "color": "#CC3355",
+      "quotes": [
+        "立希：「美、美竹學姊！Afterglow 的每首歌我都聽了好多遍……！」",
+        "蘭：「謝謝妳，立希。妳們的現場演出也很帥氣喔。」",
+        "立希：「Afterglow 果然最帥了……（努力保持冷靜）」"
+      ]
+    },
+    {
+      "id": "taki_tomoe",
+      "title": "椎名立希 × 宇田川巴",
+      "members": ["taki", "tomoe"],
+      "color": "#DD5566",
+      "quotes": [
+        "立希：「巴學姊的鼓聲超有震撼力，一直都是我憧憬的目標！」",
+        "巴：「哈哈，被同為鼓手的後輩這麼誇獎真開心，一起加油吧！」"
+      ]
+    },
+    {
+      "id": "taki_saaya",
+      "title": "椎名立希 × 山吹沙綾",
+      "members": ["taki", "saaya"],
+      "color": "#EEAA66",
+      "quotes": [
+        "沙綾：「立希辛苦啦，剛打完鼓先喝口水休息一下吧♪」",
+        "立希：「謝謝沙綾學姊……同台對鼓的感覺真的很過癮。」"
+      ]
+    },
+    {
+      "id": "tomori_mashiro",
+      "title": "高松燈 × 倉田真白",
+      "members": ["tomori", "mashiro"],
+      "color": "#77BBFF",
+      "quotes": [
+        "真白：「燈醬寫的歌詞好真誠，讀著讀著就覺得很溫暖。」",
+        "燈：「真白醬也是……能和妳聊寫詞的事，覺得好安心。」"
+      ]
+    },
+    {
+      "id": "classic_five_vocals",
+      "title": "經典五團主唱齊聚",
+      "members": ["kasumi", "ran", "aya", "yukina", "kokoro"],
+      "radius": 3.8,
+      "color": "#FFCC55",
+      "quotes": [
+        "「五大樂團主唱齊聚！今晚的舞台一定會成為傳說♪」"
+      ]
+    },
+    {
+      "id": "all_band_vocals",
+      "title": "BanG Dream! 全樂團主唱大齊聚（10 位主唱）",
+      "members": ["kasumi", "ran", "aya", "yukina", "kokoro", "mashiro", "layer", "tomori", "uika", "arale"],
+      "radius": 8.0,
+      "color": "#FFD700",
+      "quotes": [
+        "「In the name of BanG Dream! 全樂團主唱大齊聚♪」",
+        "「十支樂團的歌聲齊聚一堂！今晚的奇蹟永不落幕✨」",
+        "「閃閃發亮、迷茫前行、夢與現實交織——大家一起唱響吧♪」"
+      ]
+    }
+  ]
+}

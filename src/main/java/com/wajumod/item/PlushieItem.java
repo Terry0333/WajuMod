@@ -2,6 +2,7 @@ package com.wajumod.item;
 
 import com.wajumod.entity.PlushieEntity;
 import com.wajumod.plushie.PlushieCatalog;
+import com.wajumod.plushie.ShoulderPlushieData;
 import com.wajumod.registry.ModEntities;
 import net.minecraft.ChatFormatting;
 import net.minecraft.core.Direction;
@@ -9,7 +10,9 @@ import net.minecraft.network.chat.Component;
 import net.minecraft.network.chat.Style;
 import net.minecraft.sounds.SoundEvents;
 import net.minecraft.sounds.SoundSource;
+import net.minecraft.world.InteractionHand;
 import net.minecraft.world.InteractionResult;
+import net.minecraft.world.InteractionResultHolder;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ItemStack;
@@ -74,6 +77,36 @@ public class PlushieItem extends Item {
     }
 
     @Override
+    public InteractionResultHolder<ItemStack> use(Level level, Player player, InteractionHand hand) {
+        ItemStack stack = player.getItemInHand(hand);
+        if (player.isShiftKeyDown()) {
+            if (!level.isClientSide) {
+                ShoulderPlushieData.MountResult res = ShoulderPlushieData.tryMount(player, info.id());
+                if (res == ShoulderPlushieData.MountResult.MOUNTED_LEFT
+                        || res == ShoulderPlushieData.MountResult.MOUNTED_RIGHT) {
+                    String side = (res == ShoulderPlushieData.MountResult.MOUNTED_LEFT) ? "左肩" : "右肩";
+                    if (!player.getAbilities().instabuild) {
+                        stack.shrink(1);
+                    }
+                    level.playSound(null, player.blockPosition(), SoundEvents.WOOL_PLACE,
+                            SoundSource.PLAYERS, 0.85f, 1.35f);
+                    player.displayClientMessage(
+                            Component.literal("✨ 已將「" + info.band() + " " + info.nameZh() + "」放到" + side + "上！（按 G 鍵或空手 Shift+右鍵地面可取下）")
+                                    .withStyle(ChatFormatting.LIGHT_PURPLE), true);
+                } else {
+                    level.playSound(null, player.blockPosition(), SoundEvents.WOOL_STEP,
+                            SoundSource.PLAYERS, 0.7f, 0.75f);
+                    player.displayClientMessage(
+                            Component.literal("肩膀已經坐滿了！（按 G 鍵或空手 Shift+右鍵地面可取下）")
+                                    .withStyle(ChatFormatting.YELLOW), true);
+                }
+            }
+            return InteractionResultHolder.sidedSuccess(stack, level.isClientSide);
+        }
+        return super.use(level, player, hand);
+    }
+
+    @Override
     public void appendHoverText(ItemStack stack, @Nullable Level level, List<Component> tooltip, TooltipFlag flag) {
         tooltip.add(Component.literal("所屬樂團：")
                 .withStyle(ChatFormatting.GRAY)
@@ -83,7 +116,9 @@ public class PlushieItem extends Item {
                 .withStyle(ChatFormatting.DARK_GRAY));
         tooltip.add(Component.literal("右鍵擺放於地面、地墊或捷運座椅")
                 .withStyle(ChatFormatting.YELLOW));
-        tooltip.add(Component.literal("輕點可互動，Shift+右鍵或左鍵收回")
+        tooltip.add(Component.literal("對空 Shift+右鍵放上肩膀帶著走（最多 2 隻，按 G 取下）")
+                .withStyle(ChatFormatting.AQUA));
+        tooltip.add(Component.literal("輕點可摸頭，空手 Shift+右鍵地上娃上肩，左鍵收回")
                 .withStyle(ChatFormatting.GRAY));
     }
 }

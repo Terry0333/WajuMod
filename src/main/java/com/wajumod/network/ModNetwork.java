@@ -39,6 +39,22 @@ public final class ModNetwork {
                 SpeakerPlayS2CPacket::handle,
                 Optional.of(NetworkDirection.PLAY_TO_CLIENT)
         );
+        CHANNEL.registerMessage(
+                packetId++,
+                ShoulderPlushieSyncS2CPacket.class,
+                ShoulderPlushieSyncS2CPacket::encode,
+                ShoulderPlushieSyncS2CPacket::decode,
+                ShoulderPlushieSyncS2CPacket::handle,
+                Optional.of(NetworkDirection.PLAY_TO_CLIENT)
+        );
+        CHANNEL.registerMessage(
+                packetId++,
+                ShoulderPlushieActionC2SPacket.class,
+                ShoulderPlushieActionC2SPacket::encode,
+                ShoulderPlushieActionC2SPacket::decode,
+                ShoulderPlushieActionC2SPacket::handle,
+                Optional.of(NetworkDirection.PLAY_TO_SERVER)
+        );
     }
 
     public static void sendToServer(Object msg) {

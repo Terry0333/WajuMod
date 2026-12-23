@@ -106,10 +106,13 @@
   "item.wajumod.plushie_mewtype_ritsu": "玩偶 夢限大MewType 峰月律",
   "item.wajumod.plushie_mewtype_miyako": "玩偶 夢限大MewType 藤都子",
   "item.wajumod.plushie_mewtype_yuno": "玩偶 夢限大MewType 千石由乃",
-  "block.wajumod.peacock_light": "厄介孔雀燈（UO 橘光高頻爆閃）",
+  "block.wajumod.peacock_light": "厄介孔雀燈（極致過曝爆閃／彩虹／應援色）",
   "block.wajumod.cinema_seat_red": "台灣電影院座椅（經典紅）",
   "block.wajumod.cinema_seat_blue": "台灣電影院座椅（尊榮藍）",
   "block.wajumod.cinema_seat_vip": "台灣電影院 VIP 皮革沙發座",
   "block.wajumod.cinema_carpet": "台灣電影院地毯",
-  "block.wajumod.cinema_step_light": "電影院階梯微光燈"
+  "block.wajumod.cinema_step_light": "電影院階梯微光燈",
+  "key.categories.wajumod": "娃聚模組 (Waju Mod)",
+  "key.wajumod.toggle_eye_safe": "厄介孔雀燈：切換護眼模式（降低閃爍）",
+  "key.wajumod.dismount_shoulder": "肩上坐娃：取下肩上娃娃（Shift+G 全取下）"
 }

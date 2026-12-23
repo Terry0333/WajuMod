@@ -106,10 +106,13 @@
   "item.wajumod.plushie_mewtype_ritsu": "Yumemita MewType Minetsuki Ritsu Plushie",
   "item.wajumod.plushie_mewtype_miyako": "Yumemita MewType Fuji Miyako Plushie",
   "item.wajumod.plushie_mewtype_yuno": "Yumemita MewType Sengoku Yuno Plushie",
-  "block.wajumod.peacock_light": "UO Orange Strobe Peacock Light (Kujaku)",
+  "block.wajumod.peacock_light": "Overclocked Blinding Peacock Light (Kujaku)",
   "block.wajumod.cinema_seat_red": "Taiwan Cinema Seat (Classic Red)",
   "block.wajumod.cinema_seat_blue": "Taiwan Cinema Seat (Royal Blue)",
   "block.wajumod.cinema_seat_vip": "Taiwan Cinema VIP Leather Recliner",
   "block.wajumod.cinema_carpet": "Taiwan Cinema Carpet",
-  "block.wajumod.cinema_step_light": "Cinema Aisle LED Step"
+  "block.wajumod.cinema_step_light": "Cinema Aisle LED Step",
+  "key.categories.wajumod": "Waju Mod",
+  "key.wajumod.toggle_eye_safe": "Peacock Light: Toggle Eye-Safe Mode",
+  "key.wajumod.dismount_shoulder": "Shoulder Plushie: Dismount (Shift+G for Both)"
 }
