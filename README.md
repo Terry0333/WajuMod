@@ -2,6 +2,8 @@
 
 **Minecraft Java Edition 1.20.1 Forge** 模組 —— 在 Minecraft 裡辦一場道地的台灣 BanG Dream! 娃聚！
 
+> 本專案使用 **Antigravity** 製作。
+
 ## 下載安裝
 1. 前往本專案右側的 **[Releases](https://github.com/Terry0333/WajuMod/releases)** 下載最新版本的 `wajumod-1.7.0.jar`。
 2. 確認已安裝 **Minecraft 1.20.1 + Forge 47.x**。
@@ -69,3 +71,8 @@
 ./gradlew build
 ```
 編譯完成後會自動將最新 JAR 檔輸出至專案根目錄。
+
+---
+
+## 製作資訊
+- 本專案使用 **Antigravity** 製作。
